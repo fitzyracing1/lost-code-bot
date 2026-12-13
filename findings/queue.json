@@ -5,7 +5,7 @@
       "id": "01cfae63c531",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -29,7 +29,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "02f5af930d1b": {
@@ -98,7 +98,7 @@
       "id": "054de9b1e75a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -122,14 +122,14 @@
         "deleted_in": null,
         "live_alternative": "packages/cli/dev/vite.ts",
         "confidence": 0.65,
-        "head_sha": "7dc1e4de4b8b99e6a12bfcaf43fca07f02c7f385"
+        "head_sha": "e63e5a4b3f7fc50141c86d60fd38583e6d7026c5"
       }
     },
     "05556444a83f": {
       "id": "05556444a83f",
       "state": "new",
       "first_seen": "2026-11-18T09:27:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-18T09:27:04Z",
@@ -153,14 +153,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "070be19cda5e": {
       "id": "070be19cda5e",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -183,7 +183,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "072b3761fb9f": {
@@ -291,7 +291,7 @@
       "id": "09b7bac1a835",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -314,14 +314,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "0aa9d71b2a2b": {
       "id": "0aa9d71b2a2b",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -345,14 +345,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "0ba7e0115b4d": {
       "id": "0ba7e0115b4d",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -377,14 +377,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "0cb96a4224ea": {
       "id": "0cb96a4224ea",
       "state": "new",
       "first_seen": "2026-11-06T09:24:37Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-06T09:24:37Z",
@@ -408,14 +408,14 @@
         "deleted_in": null,
         "live_alternative": "engine/src/flutter/ci/builders/standalone/mac_ios_debug_unopt_sim_arm64.json",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "0d2b33ad621f": {
       "id": "0d2b33ad621f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -440,7 +440,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-npm-lock-admission.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "0fbf4ec0a310": {
@@ -478,7 +478,7 @@
       "id": "11746b9fe11a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -502,7 +502,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "14d25a452b80": {
@@ -547,7 +547,7 @@
       "id": "1540b7d55a3c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -571,14 +571,14 @@
         "deleted_in": null,
         "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "166f0558c40a": {
       "id": "166f0558c40a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -603,14 +603,14 @@
         "deleted_in": "22ef8a263c17f02176e3a322b76da07411092c17",
         "live_alternative": "tools/net/ynl/tests/ethtool.py",
         "confidence": 0.9,
-        "head_sha": "c7e6e95444f8ce006354c276220cbcf1948d086a"
+        "head_sha": "09a36f3815fa2b8b490d085bd52abe1817fe9b25"
       }
     },
     "170d34ecb094": {
       "id": "170d34ecb094",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -634,14 +634,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "174be4b4a7a8": {
       "id": "174be4b4a7a8",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -665,14 +665,14 @@
         "deleted_in": null,
         "live_alternative": "docs/engine/contributing/Setting-up-the-Engine-development-environment.md",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "1798118bddf7": {
       "id": "1798118bddf7",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -696,14 +696,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "17fca02b21be": {
       "id": "17fca02b21be",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -726,14 +726,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "186a8958b7cf": {
       "id": "186a8958b7cf",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -757,14 +757,14 @@
         "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "477d11a65aff1c2672af00453aac1c836bc72b81"
+        "head_sha": "1e17da8bd1b4d160431a9d9cee933c7acf0b91d5"
       }
     },
     "18ee9448da83": {
       "id": "18ee9448da83",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -857,7 +857,7 @@
       "id": "1a679e6b99d5",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -881,14 +881,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "1ab2a5e37d88": {
       "id": "1ab2a5e37d88",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -912,14 +912,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "1d8ffffaf98f": {
       "id": "1d8ffffaf98f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -943,14 +943,14 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "1e0748d2dfca": {
       "id": "1e0748d2dfca",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -974,7 +974,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "1e6c88133b3c": {
@@ -1018,7 +1018,7 @@
       "id": "1eb570cfff74",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1042,14 +1042,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "1ee3d066f1ed": {
       "id": "1ee3d066f1ed",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -1072,14 +1072,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "202dd28f2f5c": {
       "id": "202dd28f2f5c",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -1103,7 +1103,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "203e5c9d144d": {
@@ -1141,7 +1141,7 @@
       "id": "20aba0b2f856",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -1165,14 +1165,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "7dc1e4de4b8b99e6a12bfcaf43fca07f02c7f385"
+        "head_sha": "e63e5a4b3f7fc50141c86d60fd38583e6d7026c5"
       }
     },
     "214cb444215d": {
       "id": "214cb444215d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1195,14 +1195,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "22cff6d79437": {
       "id": "22cff6d79437",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -1227,7 +1227,7 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "22dfa662f099": {
@@ -1297,7 +1297,7 @@
       "id": "2563f987fd31",
       "state": "new",
       "first_seen": "2026-11-07T09:24:41Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-07T09:24:41Z",
@@ -1321,14 +1321,14 @@
         "deleted_in": null,
         "live_alternative": "dev/bots/suite_runners/run_android_hardware_smoke_tests.dart",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "25b72eaa60ef": {
       "id": "25b72eaa60ef",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1352,14 +1352,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "2645546e8b2c": {
       "id": "2645546e8b2c",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -1384,7 +1384,7 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/native-build/windows/build-windows-process-tree-addon.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "2649fccc027f": {
@@ -1453,7 +1453,7 @@
       "id": "27da8b09d41a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1477,14 +1477,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "292e9cef83a5": {
       "id": "292e9cef83a5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1508,7 +1508,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/check-docs-mdx.mts",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "2c6a57a7ccbe": {
@@ -1640,7 +1640,7 @@
       "id": "2e8ac7dd0843",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1663,7 +1663,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "2ff5a6aa8333": {
@@ -1700,7 +1700,7 @@
       "id": "310e335058e9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1724,7 +1724,7 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/macos-bundle-updates.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "3173aae32ae2": {
@@ -1762,7 +1762,7 @@
       "id": "334da1587b3b",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -1786,14 +1786,14 @@
         "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "987bc4650db972fe37d7b1551a2ba21032fe681e"
+        "head_sha": "7e105872e872486cc2ef500c06f44a2685bf5a59"
       }
     },
     "34bdc9d9b46c": {
       "id": "34bdc9d9b46c",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -1817,14 +1817,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "34e887eea650": {
       "id": "34e887eea650",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1848,7 +1848,7 @@
         "deleted_in": null,
         "live_alternative": "docs/engine/testing/Testing-the-engine.md",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "38163269801d": {
@@ -1886,7 +1886,7 @@
       "id": "38302bdc0ba5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1911,7 +1911,7 @@
         "deleted_in": null,
         "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "38dc3951a048": {
@@ -1978,7 +1978,7 @@
       "id": "3985c53bbf7f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2001,14 +2001,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "39fe6acda72c": {
       "id": "39fe6acda72c",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -2032,14 +2032,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "3a2605275c6d": {
       "id": "3a2605275c6d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2062,7 +2062,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "3bc2d1595eba": {
@@ -2100,7 +2100,7 @@
       "id": "3d155d8d383f",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -2125,14 +2125,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/validate-agent-guide.py",
         "confidence": 0.75,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "3f76418849b7": {
       "id": "3f76418849b7",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -2157,14 +2157,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/native-build/windows/build-windows-security-addon.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "3ff1d8689c6f": {
       "id": "3ff1d8689c6f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2188,14 +2188,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/github/resolve-openclaw-ref.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "4137ab9fc93c": {
       "id": "4137ab9fc93c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2219,14 +2219,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/node/debugRecorder.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "440225205696": {
       "id": "440225205696",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2251,14 +2251,14 @@
         "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
         "live_alternative": "tensorflow/lite/g3doc/android/delegates/nnapi.md",
         "confidence": 0.75,
-        "head_sha": "987bc4650db972fe37d7b1551a2ba21032fe681e"
+        "head_sha": "7e105872e872486cc2ef500c06f44a2685bf5a59"
       }
     },
     "4417eaee9370": {
       "id": "4417eaee9370",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -2283,14 +2283,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/template/build-orcad-template.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "4532a91044cb": {
       "id": "4532a91044cb",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2313,14 +2313,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "45a289935658": {
       "id": "45a289935658",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -2345,14 +2345,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "46155348328c": {
       "id": "46155348328c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2375,14 +2375,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "47271020f601": {
       "id": "47271020f601",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -2405,14 +2405,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "474a7c553095": {
       "id": "474a7c553095",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2436,14 +2436,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/relay-build-limit-warnings.mts",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "47ae5137c8f9": {
       "id": "47ae5137c8f9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2467,14 +2467,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "482aacfa76a9": {
       "id": "482aacfa76a9",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -2498,14 +2498,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "49083294269b": {
       "id": "49083294269b",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -2543,7 +2543,7 @@
       "id": "4a46bd8d5f22",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -2568,14 +2568,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/evaluate-relevance.py",
         "confidence": 0.75,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "4b87b40d6dbb": {
       "id": "4b87b40d6dbb",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -2598,14 +2598,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "4cbd39a447e9": {
       "id": "4cbd39a447e9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2637,7 +2637,7 @@
       "id": "4d5d6f2ec124",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2662,14 +2662,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-additional-checks.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "4df73733a55c": {
       "id": "4df73733a55c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2692,14 +2692,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "4e29b36682c0": {
       "id": "4e29b36682c0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2723,14 +2723,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "501827a1c0ab": {
       "id": "501827a1c0ab",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2754,14 +2754,14 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/stable-releases.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "51b1e86cab3f": {
       "id": "51b1e86cab3f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2784,14 +2784,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "527d029b845a": {
       "id": "527d029b845a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2815,14 +2815,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/release-context.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "539b3b8c73da": {
       "id": "539b3b8c73da",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2847,14 +2847,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-build-manifest.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "563f2a70bbc9": {
       "id": "563f2a70bbc9",
       "state": "new",
       "first_seen": "2026-11-20T09:23:59Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-20T09:23:59Z",
@@ -2878,14 +2878,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/release-ci-summary.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "599a9e9cd997": {
       "id": "599a9e9cd997",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -2908,7 +2908,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "5ceaaf238bff": {
@@ -2977,7 +2977,7 @@
       "id": "5f83ddec1afc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3001,14 +3001,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/expectedEditCaptureController.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "614f467624ed": {
       "id": "614f467624ed",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -3045,7 +3045,7 @@
       "id": "61628d97e2f5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3069,14 +3069,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/verify-authorized-beta-focused-candidate.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "617748afa8bc": {
       "id": "617748afa8bc",
       "state": "new",
       "first_seen": "2026-11-22T09:23:55Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-22T09:23:55Z",
@@ -3100,14 +3100,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "629a16c7fa3e": {
       "id": "629a16c7fa3e",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3131,14 +3131,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "6568d96f5f86": {
       "id": "6568d96f5f86",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3162,14 +3162,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "656b85d0bb75": {
       "id": "656b85d0bb75",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3192,7 +3192,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "665a53a2ecbb": {
@@ -3230,7 +3230,7 @@
       "id": "66bd517b7f5d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3254,7 +3254,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "674451f24a42": {
@@ -3293,7 +3293,7 @@
       "id": "6789826889e5",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -3317,14 +3317,14 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/reference/package-management.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "67945624619e": {
       "id": "67945624619e",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3347,7 +3347,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "67f66668b0e7": {
@@ -3415,7 +3415,7 @@
       "id": "68eaed5e1911",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3439,14 +3439,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "692a4b63aede": {
       "id": "692a4b63aede",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -3471,7 +3471,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/smoke-stacks.sh",
         "confidence": 0.75,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "6935c268d390": {
@@ -3510,7 +3510,7 @@
       "id": "696d2d4d49fc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3534,7 +3534,7 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/test/pipeline/test/fixtures/config.json",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "6baeede85508": {
@@ -3572,7 +3572,7 @@
       "id": "6bcd3631e138",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3596,14 +3596,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "6c07753810d0": {
       "id": "6c07753810d0",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -3627,7 +3627,7 @@
         "deleted_in": "43a0f254074dc5f18c00817ca969514de4202533",
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "987bc4650db972fe37d7b1551a2ba21032fe681e"
+        "head_sha": "7e105872e872486cc2ef500c06f44a2685bf5a59"
       }
     },
     "6c0952cc2121": {
@@ -3664,7 +3664,7 @@
       "id": "6c675504001d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3687,7 +3687,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "6ca082e761b3": {
@@ -3788,7 +3788,7 @@
       "id": "6df68a45abc3",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3819,7 +3819,7 @@
       "id": "6dfd61fb6f9b",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3844,14 +3844,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/detect-private-keys.mts",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "6e5660610361": {
       "id": "6e5660610361",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -3876,14 +3876,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/prebuilds/build-orcad-prebuilds.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "6e889f41b8c3": {
       "id": "6e889f41b8c3",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3907,14 +3907,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "6f31b545e856": {
       "id": "6f31b545e856",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3938,14 +3938,14 @@
         "deleted_in": "c70aee247e831d21895f5ea3dda7497c50af0721",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "6f6aee5e7fa2": {
       "id": "6f6aee5e7fa2",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -3969,7 +3969,7 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/reference/package-management.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "6feca5ed61f2": {
@@ -4006,7 +4006,7 @@
       "id": "702578aa33df",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4031,14 +4031,14 @@
         "deleted_in": null,
         "live_alternative": ".ci/update_windows/update.py",
         "confidence": 0.8,
-        "head_sha": "35415aed11de69d5aee991790e29648e3dabfacd"
+        "head_sha": "6fe8a34635f29664a0e2b12cc135c4426fe24dda"
       }
     },
     "71173d7dfd63": {
       "id": "71173d7dfd63",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4101,7 +4101,7 @@
       "id": "733f7f23f771",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -4131,14 +4131,14 @@
         "deleted_in": null,
         "live_alternative": "LICENSE.txt",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "73abac0e488d": {
       "id": "73abac0e488d",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -4163,14 +4163,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/versioning/adhoc-build-version.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "73db37d5896b": {
       "id": "73db37d5896b",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4194,14 +4194,14 @@
         "deleted_in": null,
         "live_alternative": "docs/contributing/Chat.md",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "7404d4bfcc5d": {
       "id": "7404d4bfcc5d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4224,7 +4224,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "74a8ca6ef62c": {
@@ -4262,7 +4262,7 @@
       "id": "75ac70b9c751",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -4287,7 +4287,7 @@
         "deleted_in": null,
         "live_alternative": "cli/scripts/run-python.mjs",
         "confidence": 0.75,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "7609c49073d4": {
@@ -4325,7 +4325,7 @@
       "id": "7666d572e4c6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4349,7 +4349,7 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/test/simulation/inlineEdit/inlineEditTester.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "76c8e563c87b": {
@@ -4387,7 +4387,7 @@
       "id": "770b8e5bcf17",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -4412,14 +4412,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "77506738c9a7": {
       "id": "77506738c9a7",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4451,7 +4451,7 @@
       "id": "77a5edd0c1e9",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -4476,14 +4476,14 @@
         "deleted_in": null,
         "live_alternative": ".github/review-ownership/resolve-review-target.mjs",
         "confidence": 0.8,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "77d8c9aa15f6": {
       "id": "77d8c9aa15f6",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -4508,14 +4508,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "77fc1b09b100": {
       "id": "77fc1b09b100",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4539,14 +4539,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/inlineEditDebugComponent.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "783fb46ed863": {
       "id": "783fb46ed863",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -4569,7 +4569,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "798c43280d9b": {
@@ -4607,7 +4607,7 @@
       "id": "79a0efe50069",
       "state": "new",
       "first_seen": "2026-11-16T09:37:28Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-16T09:37:28Z",
@@ -4631,14 +4631,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "79d21e73c390": {
       "id": "79d21e73c390",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4662,14 +4662,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "7a1beafc6284": {
       "id": "7a1beafc6284",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4693,7 +4693,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "7a425cd12eaf": {
@@ -4732,7 +4732,7 @@
       "id": "7ae21577940d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4757,14 +4757,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-static-step.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "7b0be18396da": {
       "id": "7b0be18396da",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4789,14 +4789,14 @@
         "deleted_in": null,
         "live_alternative": "packages/plugins/figma/skills/figma-generate-library/references/token-creation.md",
         "confidence": 0.55,
-        "head_sha": "7dc1e4de4b8b99e6a12bfcaf43fca07f02c7f385"
+        "head_sha": "e63e5a4b3f7fc50141c86d60fd38583e6d7026c5"
       }
     },
     "7b8891ff6cb8": {
       "id": "7b8891ff6cb8",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -4834,7 +4834,7 @@
       "id": "7be80a4304c3",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4866,7 +4866,7 @@
       "id": "7c12f7b3f3a0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4890,14 +4890,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "7dc1e4de4b8b99e6a12bfcaf43fca07f02c7f385"
+        "head_sha": "e63e5a4b3f7fc50141c86d60fd38583e6d7026c5"
       }
     },
     "7c474dcfad9c": {
       "id": "7c474dcfad9c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4921,14 +4921,14 @@
         "deleted_in": null,
         "live_alternative": "docs/platforms/android/Android-Platform-Views.md",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "7d91cdca0dbd": {
       "id": "7d91cdca0dbd",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -4953,7 +4953,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/smoke-domains.sh",
         "confidence": 0.75,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "7ec14f80cd43": {
@@ -4992,7 +4992,7 @@
       "id": "7fd9e9698a61",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -5015,14 +5015,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "80613f19ece7": {
       "id": "80613f19ece7",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5046,14 +5046,14 @@
         "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "477d11a65aff1c2672af00453aac1c836bc72b81"
+        "head_sha": "1e17da8bd1b4d160431a9d9cee933c7acf0b91d5"
       }
     },
     "810764dfa0e0": {
       "id": "810764dfa0e0",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -5076,14 +5076,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "817b4edc5ec6": {
       "id": "817b4edc5ec6",
       "state": "new",
       "first_seen": "2026-12-06T09:46:54Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-06T09:46:54Z",
@@ -5106,7 +5106,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "81d400b9c9be": {
@@ -5144,7 +5144,7 @@
       "id": "8284af8da589",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5169,7 +5169,7 @@
         "deleted_in": null,
         "live_alternative": ".github/actions/git-owner/owner.py",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "831d7ab39bbb": {
@@ -5268,7 +5268,7 @@
       "id": "84d898cccf55",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5291,7 +5291,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "84e84a007297": {
@@ -5335,7 +5335,7 @@
       "id": "8593ffdadd83",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -5359,7 +5359,7 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/reference/package-management.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "861372d9db0e": {
@@ -5398,7 +5398,7 @@
       "id": "877b0c7f7710",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -5421,14 +5421,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "883ece07f9fe": {
       "id": "883ece07f9fe",
       "state": "new",
       "first_seen": "2026-11-25T09:25:54Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-25T09:25:54Z",
@@ -5452,14 +5452,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "88af0ff147b5": {
       "id": "88af0ff147b5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5483,14 +5483,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "88afc2639e8a": {
       "id": "88afc2639e8a",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -5514,14 +5514,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "8960b439605e": {
       "id": "8960b439605e",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5545,14 +5545,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "8a4558624cdc": {
       "id": "8a4558624cdc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5584,7 +5584,7 @@
       "id": "8b3b91b8dc83",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -5607,14 +5607,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "8b6fb63dff6f": {
       "id": "8b6fb63dff6f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5638,7 +5638,7 @@
         "deleted_in": null,
         "live_alternative": "docs/contributing/Setting-up-the-Framework-development-environment.md",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "8d898d28d160": {
@@ -5677,7 +5677,7 @@
       "id": "8e476b308c36",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5702,14 +5702,14 @@
         "deleted_in": null,
         "live_alternative": "main.py",
         "confidence": 0.8,
-        "head_sha": "35415aed11de69d5aee991790e29648e3dabfacd"
+        "head_sha": "6fe8a34635f29664a0e2b12cc135c4426fe24dda"
       }
     },
     "8eb7953e6d57": {
       "id": "8eb7953e6d57",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5733,14 +5733,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/release-upgrade-baseline.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "8f6dee6e2668": {
       "id": "8f6dee6e2668",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5764,14 +5764,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/nesFeedbackSubmitter.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "90edfbeeff56": {
       "id": "90edfbeeff56",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5795,14 +5795,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/full-release-candidate-contract.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "9135964518f0": {
       "id": "9135964518f0",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -5827,14 +5827,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/releases/pick_tags.py",
         "confidence": 0.8,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "914b5924e927": {
       "id": "914b5924e927",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -5858,14 +5858,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "91704d94a14a": {
       "id": "91704d94a14a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5897,7 +5897,7 @@
       "id": "91726d3b461d",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -5921,14 +5921,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs",
         "confidence": 0.7,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "91921b1a44c4": {
       "id": "91921b1a44c4",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -5952,14 +5952,14 @@
         "deleted_in": "50b0cf2bd8e0dee902d9ca4e0cb45c9e0e743bd8",
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "987bc4650db972fe37d7b1551a2ba21032fe681e"
+        "head_sha": "7e105872e872486cc2ef500c06f44a2685bf5a59"
       }
     },
     "9209703e1380": {
       "id": "9209703e1380",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5983,14 +5983,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/common/observableWorkspaceRecordingReplayer.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "93392fdc9987": {
       "id": "93392fdc9987",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -6015,14 +6015,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/native-build/windows/windows-process-tree-creation-time.cjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "93ceb431d74a": {
       "id": "93ceb431d74a",
       "state": "new",
       "first_seen": "2026-11-07T09:24:41Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-07T09:24:41Z",
@@ -6047,14 +6047,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/process-memory.mts",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "956c407ca5b5": {
       "id": "956c407ca5b5",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6077,7 +6077,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "98bd72be9b86": {
@@ -6114,7 +6114,7 @@
       "id": "993a3c0217f4",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6139,7 +6139,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-collect-checks.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "99fad79d3295": {
@@ -6178,7 +6178,7 @@
       "id": "9a678441c447",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -6202,14 +6202,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "9ba5f4bffc13": {
       "id": "9ba5f4bffc13",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6232,7 +6232,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "9c0fe2556019": {
@@ -6271,7 +6271,7 @@
       "id": "9c8f1d93e894",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6295,7 +6295,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "9dc42ae64460": {
@@ -6370,7 +6370,7 @@
       "id": "9e14b7d3a466",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6394,7 +6394,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/swift-toolchain.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "a1c840f38dcc": {
@@ -6494,7 +6494,7 @@
       "id": "a41f3404b73f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6517,14 +6517,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "a43632de02db": {
       "id": "a43632de02db",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6548,14 +6548,14 @@
         "deleted_in": "9ff3a29a72c0885366017b5379608554592b7e97",
         "live_alternative": null,
         "confidence": 0.8,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "a4992b93221b": {
       "id": "a4992b93221b",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6578,14 +6578,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "a56c0a125855": {
       "id": "a56c0a125855",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6609,14 +6609,14 @@
         "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "477d11a65aff1c2672af00453aac1c836bc72b81"
+        "head_sha": "1e17da8bd1b4d160431a9d9cee933c7acf0b91d5"
       }
     },
     "a5b2a2a32f13": {
       "id": "a5b2a2a32f13",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6639,14 +6639,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "a5c41d866c3e": {
       "id": "a5c41d866c3e",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -6670,14 +6670,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "a65222c8c58c": {
       "id": "a65222c8c58c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6701,14 +6701,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "a664c971987c": {
       "id": "a664c971987c",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6732,14 +6732,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "a7938804cdca": {
       "id": "a7938804cdca",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6763,14 +6763,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/ci-ios-smoke-plan.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "a7b1d71bef7e": {
       "id": "a7b1d71bef7e",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6794,14 +6794,14 @@
         "deleted_in": null,
         "live_alternative": "build/next/nls-plugin.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "a83cf6e3365b": {
       "id": "a83cf6e3365b",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6824,14 +6824,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "a8e29660635d": {
       "id": "a8e29660635d",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -6856,14 +6856,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "a8ee8a3fa2bf": {
       "id": "a8ee8a3fa2bf",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6887,14 +6887,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "a8f531c1b2aa": {
       "id": "a8f531c1b2aa",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6917,14 +6917,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "aa10ae9c0bea": {
       "id": "aa10ae9c0bea",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6948,7 +6948,7 @@
         "deleted_in": "e59ad6ebda1d92de58cb55e230f9e1aa130c059b",
         "live_alternative": null,
         "confidence": 0.8,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "aacf3fd8b812": {
@@ -6986,7 +6986,7 @@
       "id": "ac65ce518d10",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7009,14 +7009,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "aecc677a3252": {
       "id": "aecc677a3252",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -7041,7 +7041,7 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "af3460eec178": {
@@ -7080,7 +7080,7 @@
       "id": "af67ad12df4e",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -7104,7 +7104,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "b11ac59159af": {
@@ -7143,7 +7143,7 @@
       "id": "b1b4438a6f27",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7166,14 +7166,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "b1bccc38cda0": {
       "id": "b1bccc38cda0",
       "state": "new",
       "first_seen": "2026-11-04T09:25:34Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-04T09:25:34Z",
@@ -7198,7 +7198,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-adaptive-priors.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "b2fa3fd6a6f3": {
@@ -7236,7 +7236,7 @@
       "id": "b3434f3d74b7",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7260,7 +7260,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "97f726cb4723b3c6c4733a5e4d0763b5d24d7208"
+        "head_sha": "30db9e2b2fd558aac4788a866dd5cf02d53b181c"
       }
     },
     "b4251c036bb9": {
@@ -7298,7 +7298,7 @@
       "id": "b4f636dcfebc",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -7322,7 +7322,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "b65a60acd4fe": {
@@ -7391,7 +7391,7 @@
       "id": "b7424e391fea",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7422,7 +7422,7 @@
       "id": "b76d06e889d2",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7446,14 +7446,14 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "b8f4812f86e0": {
       "id": "b8f4812f86e0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7477,14 +7477,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ios-screenshot-evidence.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "b9ff16419b4d": {
       "id": "b9ff16419b4d",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7509,7 +7509,7 @@
         "deleted_in": null,
         "live_alternative": "src/transformers/cli/chat.py",
         "confidence": 0.8,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "ba99195cd62a": {
@@ -7578,7 +7578,7 @@
       "id": "baf374dcc8e1",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7602,14 +7602,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "bb67e62f6447": {
       "id": "bb67e62f6447",
       "state": "new",
       "first_seen": "2026-12-01T09:31:40Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-01T09:31:40Z",
@@ -7641,7 +7641,7 @@
       "id": "bbf23d682f91",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7664,14 +7664,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "bbf3b773af09": {
       "id": "bbf3b773af09",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7695,14 +7695,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "bc16696ebe42": {
       "id": "bc16696ebe42",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7727,14 +7727,14 @@
         "deleted_in": null,
         "live_alternative": "main.py",
         "confidence": 0.8,
-        "head_sha": "35415aed11de69d5aee991790e29648e3dabfacd"
+        "head_sha": "6fe8a34635f29664a0e2b12cc135c4426fe24dda"
       }
     },
     "bc59f5caefb8": {
       "id": "bc59f5caefb8",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7758,7 +7758,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "bc79a623be45": {
@@ -7797,7 +7797,7 @@
       "id": "bc7f6e22ff23",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7820,14 +7820,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "bd09500e4eb6": {
       "id": "bd09500e4eb6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7850,7 +7850,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "bdca48cc49d4": {
@@ -7887,7 +7887,7 @@
       "id": "be6cc559820d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7910,7 +7910,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "bf3ea46a0e60": {
@@ -7978,7 +7978,7 @@
       "id": "bfed27b66459",
       "state": "new",
       "first_seen": "2026-11-17T09:24:26Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-17T09:24:26Z",
@@ -8003,7 +8003,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-resolve-runner-profile.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "c06cbda45964": {
@@ -8041,7 +8041,7 @@
       "id": "c181adeb5487",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -8066,14 +8066,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/versioning/hourly-build-version.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "c21c8fc3ed79": {
       "id": "c21c8fc3ed79",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -8096,14 +8096,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "c37127ae3680": {
       "id": "c37127ae3680",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8127,7 +8127,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/full-release-publication-contract.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "c3ae2b57c448": {
@@ -8228,7 +8228,7 @@
       "id": "c58ab62b6667",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -8251,14 +8251,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "c5f37b4dc554": {
       "id": "c5f37b4dc554",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8282,7 +8282,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "51a1e384065dee75257fb14c660a43f416024f45"
+        "head_sha": "62f9362faa80d5e1bc160641f6c78eebc75050ef"
       }
     },
     "c61637aefd04": {
@@ -8327,7 +8327,7 @@
       "id": "c62d99e28c5c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8358,7 +8358,7 @@
       "id": "c64433019523",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8382,14 +8382,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/swift-build-cache-metadata.py",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "c6b08d8d02cb": {
       "id": "c6b08d8d02cb",
       "state": "new",
       "first_seen": "2026-10-30T09:27:03Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-30T09:27:03Z",
@@ -8457,7 +8457,7 @@
       "id": "c8f1e8912570",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8481,14 +8481,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "ca758b10d2d5": {
       "id": "ca758b10d2d5",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -8512,14 +8512,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "7dc1e4de4b8b99e6a12bfcaf43fca07f02c7f385"
+        "head_sha": "e63e5a4b3f7fc50141c86d60fd38583e6d7026c5"
       }
     },
     "cb4e79465e08": {
       "id": "cb4e79465e08",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8543,14 +8543,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-xcodebuild.py",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "cbe78fefa01d": {
       "id": "cbe78fefa01d",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -8575,14 +8575,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/validate-csv.py",
         "confidence": 0.75,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "cc1cb7595d1c": {
       "id": "cc1cb7595d1c",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -8606,14 +8606,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "cccefb986e5e": {
       "id": "cccefb986e5e",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8636,14 +8636,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "d0653397e638": {
       "id": "d0653397e638",
       "state": "new",
       "first_seen": "2026-11-18T09:27:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-18T09:27:04Z",
@@ -8666,7 +8666,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "d170c05be9fe": {
@@ -8704,7 +8704,7 @@
       "id": "d4231c34632d",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -8727,14 +8727,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "d4d9f9c7e880": {
       "id": "d4d9f9c7e880",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8766,7 +8766,7 @@
       "id": "d5b2c2c0bf5b",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -8790,14 +8790,14 @@
         "deleted_in": "6c2bf6576321ad53ff1eb6d66b6efae2c93ef4e0",
         "live_alternative": null,
         "confidence": 0.55,
-        "head_sha": "987bc4650db972fe37d7b1551a2ba21032fe681e"
+        "head_sha": "7e105872e872486cc2ef500c06f44a2685bf5a59"
       }
     },
     "d61ad506f7ac": {
       "id": "d61ad506f7ac",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -8821,14 +8821,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "d637b50b5146": {
       "id": "d637b50b5146",
       "state": "new",
       "first_seen": "2026-10-27T09:34:46Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-27T09:34:46Z",
@@ -8852,14 +8852,14 @@
         "deleted_in": null,
         "live_alternative": ".github/nix-hashes/publish.sh",
         "confidence": 0.7,
-        "head_sha": "7dc1e4de4b8b99e6a12bfcaf43fca07f02c7f385"
+        "head_sha": "e63e5a4b3f7fc50141c86d60fd38583e6d7026c5"
       }
     },
     "d6a6343b0150": {
       "id": "d6a6343b0150",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8883,7 +8883,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "d7bb6132844f": {
@@ -8952,7 +8952,7 @@
       "id": "d8eb4d91cab3",
       "state": "new",
       "first_seen": "2026-11-22T09:23:55Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-22T09:23:55Z",
@@ -8977,14 +8977,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci/check_macos_notary_auth.py",
         "confidence": 0.8,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "d9ac29f55108": {
       "id": "d9ac29f55108",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9009,14 +9009,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/release-context.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "d9be4158242d": {
       "id": "d9be4158242d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9040,14 +9040,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/release-tooling-identity.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "dab4d2e94fce": {
       "id": "dab4d2e94fce",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9079,7 +9079,7 @@
       "id": "db5b5af839ca",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9111,7 +9111,7 @@
       "id": "dc717c7f7d29",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9136,7 +9136,7 @@
         "deleted_in": null,
         "live_alternative": ".ci/update_windows/update.py",
         "confidence": 0.8,
-        "head_sha": "35415aed11de69d5aee991790e29648e3dabfacd"
+        "head_sha": "6fe8a34635f29664a0e2b12cc135c4426fe24dda"
       }
     },
     "dc9cb8b17e42": {
@@ -9205,7 +9205,7 @@
       "id": "dd554b4c2980",
       "state": "new",
       "first_seen": "2026-11-25T09:25:54Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-25T09:25:54Z",
@@ -9229,14 +9229,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "df7fbd6746dd": {
       "id": "df7fbd6746dd",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9261,7 +9261,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/macos-native-runtime-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "dff877f63c19": {
@@ -9299,7 +9299,7 @@
       "id": "e167b1a1ca2c",
       "state": "new",
       "first_seen": "2026-10-30T09:27:03Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-30T09:27:03Z",
@@ -9330,7 +9330,7 @@
       "id": "e1e7b3f21715",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -9354,7 +9354,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "e2503867ff08": {
@@ -9398,7 +9398,7 @@
       "id": "e305ad26f7a0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9422,14 +9422,14 @@
         "deleted_in": null,
         "live_alternative": "engine/src/flutter/impeller/renderer/renderer_unittests.cc",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "e325c8679b18": {
       "id": "e325c8679b18",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9452,14 +9452,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "e3533300fe1b": {
       "id": "e3533300fe1b",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -9484,14 +9484,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/generate-catalog-summary.py",
         "confidence": 0.75,
-        "head_sha": "24355cfcc5296872bd9ebda9fe523f8b92230075"
+        "head_sha": "a1f412b4217817b7a6425351b3e8611aa1c4489e"
       }
     },
     "e3cf2e053971": {
       "id": "e3cf2e053971",
       "state": "new",
       "first_seen": "2026-11-18T09:27:04Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-18T09:27:04Z",
@@ -9515,14 +9515,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "e47e9dda26b1": {
       "id": "e47e9dda26b1",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9554,7 +9554,7 @@
       "id": "e4f2f668341a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9578,14 +9578,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/validate-authorized-beta-focused-evidence.mts",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "e5c3b06ea455": {
       "id": "e5c3b06ea455",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9609,14 +9609,14 @@
         "deleted_in": null,
         "live_alternative": ".github/pull_request_template.md",
         "confidence": 0.55,
-        "head_sha": "51a1e384065dee75257fb14c660a43f416024f45"
+        "head_sha": "62f9362faa80d5e1bc160641f6c78eebc75050ef"
       }
     },
     "e7113cc340dd": {
       "id": "e7113cc340dd",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9640,14 +9640,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/full-release-validation-state.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "e78837998a22": {
       "id": "e78837998a22",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -9670,14 +9670,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "e80daab799f3": {
       "id": "e80daab799f3",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -9701,14 +9701,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/electron-installation/platform-layout/install-electron-package-binary.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "e8397c11b686": {
       "id": "e8397c11b686",
       "state": "new",
       "first_seen": "2026-10-30T09:27:03Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-30T09:27:03Z",
@@ -9732,7 +9732,7 @@
         "deleted_in": null,
         "live_alternative": "src/vs/platform/agentHost/node/claude/claudeAgent.ts",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "e8f6fa47ca25": {
@@ -9770,7 +9770,7 @@
       "id": "e93a9d2d4757",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -9794,7 +9794,7 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/getting-started/platform-support.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "ea1ce37d812b": {
@@ -9833,7 +9833,7 @@
       "id": "eb0d4e94b8cc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9857,7 +9857,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/upgrade-survivor-policy.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "ec71a3f98111": {
@@ -9927,7 +9927,7 @@
       "id": "ed29647af0ba",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -9950,7 +9950,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "eda64366b526": {
@@ -9988,7 +9988,7 @@
       "id": "ee09841af308",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10012,14 +10012,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "ee38dbea718f": {
       "id": "ee38dbea718f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10050,7 +10050,7 @@
       "id": "efa249524b45",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10074,14 +10074,14 @@
         "deleted_in": null,
         "live_alternative": "packages/flutter_tools/test/general.shard/android/gradle_utils_test.dart",
         "confidence": 0.55,
-        "head_sha": "b81e46bf275e3019c912276e9483fec6c5814c7a"
+        "head_sha": "e9c4dc6f4e429488a2d30f98dc2cb3b596356812"
       }
     },
     "f07bf699d2b7": {
       "id": "f07bf699d2b7",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -10105,7 +10105,7 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/prebuilds/merge-orcad-prebuilds.mjs",
         "confidence": 0.8,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "f14ae5beb432": {
@@ -10143,7 +10143,7 @@
       "id": "f18fd06bfdc4",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -10168,14 +10168,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "114bd172ccb700855dcb15aacbe7daef4ec86cd7"
+        "head_sha": "6da7ce58c1a07a0b6b65ea38e04ed086bf46fa68"
       }
     },
     "f20b6b7dfaf2": {
       "id": "f20b6b7dfaf2",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10199,14 +10199,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "f2ed2bbe74e5": {
       "id": "f2ed2bbe74e5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10230,14 +10230,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/assets/prompts/skills/agent-customization/references/hooks.md",
         "confidence": 0.55,
-        "head_sha": "86cb8036e2b997b118c321af81a9e2241824716b"
+        "head_sha": "5a0880be80b0c885ec4905e00fb105cb5d88cc5b"
       }
     },
     "f56a2482c69f": {
       "id": "f56a2482c69f",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10260,7 +10260,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "f604f8ce9abb": {
@@ -10298,7 +10298,7 @@
       "id": "f6ab5fc23d23",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10323,14 +10323,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-production-audit.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "f7ca5871f754": {
       "id": "f7ca5871f754",
       "state": "new",
       "first_seen": "2026-11-22T09:23:55Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-22T09:23:55Z",
@@ -10355,14 +10355,14 @@
         "deleted_in": null,
         "live_alternative": "packages/cli-rs/parity/machines/plugins.test.tsx",
         "confidence": 0.75,
-        "head_sha": "7dc1e4de4b8b99e6a12bfcaf43fca07f02c7f385"
+        "head_sha": "e63e5a4b3f7fc50141c86d60fd38583e6d7026c5"
       }
     },
     "f83c93d96d01": {
       "id": "f83c93d96d01",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10386,14 +10386,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f41361e028fad43d70563878f30089e2a4eba067"
+        "head_sha": "1c80923ff5006e7a3612fce0345b376750db2460"
       }
     },
     "f8f3ad188ce1": {
       "id": "f8f3ad188ce1",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10417,7 +10417,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "fa377881d6ac": {
@@ -10456,7 +10456,7 @@
       "id": "faf17fbbd267",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10480,14 +10480,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-collect-checks.sh",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "fafc4a604ef1": {
       "id": "fafc4a604ef1",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10511,14 +10511,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/full-release-validation-policy.mjs",
         "confidence": 0.8,
-        "head_sha": "7a03954209173e71388830fe837a1d87b1bc3033"
+        "head_sha": "e640a56bdd716ec803efa94a5af34612a762ed10"
       }
     },
     "fb4ce15fcfb6": {
       "id": "fb4ce15fcfb6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10543,14 +10543,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci/cache-retention.mjs",
         "confidence": 0.8,
-        "head_sha": "52d4ffcb9e0354ef4e55069eaa587ecf2cfb5413"
+        "head_sha": "22f3292724fdc3f0011ceadfdda230f961cbdb59"
       }
     },
     "fb7994daca03": {
       "id": "fb7994daca03",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10573,14 +10573,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "bfd7eeb78ba798ea9d6528b7b6e6901c4e662248"
+        "head_sha": "3924b12e5eb50c905ddbca311c829b31e8b2707b"
       }
     },
     "fc73999400b9": {
       "id": "fc73999400b9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10604,14 +10604,14 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/pm-audit-status.md",
         "confidence": 0.55,
-        "head_sha": "cc610710669bd5f38c67a72a251dd6014317076e"
+        "head_sha": "1b023c483be5048c91d793397149ea4b42361aa0"
       }
     },
     "fc79b7768c86": {
       "id": "fc79b7768c86",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10635,14 +10635,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "fcd5ff24b6f6": {
       "id": "fcd5ff24b6f6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10665,14 +10665,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "741a7ae1a55f760398cf93ae3fd9dbd97cb07e90"
+        "head_sha": "bb6cdc38265d7e445b9ae6e18ff025cc918a9b87"
       }
     },
     "fcf2f7ebf83c": {
       "id": "fcf2f7ebf83c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-12T09:30:04Z",
+      "last_seen": "2026-12-13T09:26:02Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10697,7 +10697,7 @@
         "deleted_in": null,
         "live_alternative": "main.py",
         "confidence": 0.8,
-        "head_sha": "35415aed11de69d5aee991790e29648e3dabfacd"
+        "head_sha": "6fe8a34635f29664a0e2b12cc135c4426fe24dda"
       }
     },
     "fe60adc0a327": {
