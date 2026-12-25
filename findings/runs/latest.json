@@ -1,8 +1,8 @@
 {
-  "scanned_at": "2026-12-24T09:23:36Z",
+  "scanned_at": "2026-12-25T09:24:22Z",
   "repos": {
     "codecrafters-io/build-your-own-x": 0,
-    "morluto/rea": 9,
+    "morluto/rea": 11,
     "freeCodeCamp/freeCodeCamp": 40,
     "openclaw/openclaw": 40,
     "mattpocock/skills": 1,
@@ -20,16 +20,16 @@
     "n8n-io/n8n": 25,
     "ossu/computer-science": 0,
     "DigitalPlatDev/FreeDomain": 0,
+    "stablyai/orca": 28,
     "anthropics/skills": 3,
     "vuejs/vue": 0,
-    "stablyai/orca": 28,
     "massgravel/Microsoft-Activation-Scripts": 0,
     "microsoft/markitdown": 0,
     "tensorflow/tensorflow": 11,
     "521xueweihan/HelloGitHub": 0,
     "trekhleb/javascript-algorithms": 8,
     "microsoft/vscode": 40,
-    "ultraworkers/claw-code": 2,
+    "ultraworkers/claw-code": 0,
     "ohmyzsh/ohmyzsh": 6,
     "ollama/ollama": 0,
     "jackfrued/Python-100-Days": 40,
@@ -37,8 +37,8 @@
     "flutter/flutter": 34,
     "msitarzewski/agency-agents": 0,
     "twbs/bootstrap": 6,
-    "huggingface/transformers": 40,
     "nextlevelbuilder/ui-ux-pro-max-skill": 11,
+    "huggingface/transformers": 40,
     "clash-verge-rev/clash-verge-rev": 0,
     "AUTOMATIC1111/stable-diffusion-webui": 0,
     "Graphify-Labs/graphify": 0,
@@ -56,7 +56,7 @@
   },
   "api_calls": 194,
   "rate_remaining": 4804,
-  "seconds": 306,
+  "seconds": 327,
   "findings": [
     {
       "repo": "morluto/rea",
@@ -75,7 +75,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci/cache-retention.mjs",
       "confidence": 0.8,
-      "head_sha": "5f3db084f30d2fa1c54700dcfe1e85937e99ca90"
+      "head_sha": "3caaac8f3e0cbf86002dde5bc692bd125292910c"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -93,7 +93,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -111,7 +111,7 @@
       "deleted_in": "e59ad6ebda1d92de58cb55e230f9e1aa130c059b",
       "live_alternative": null,
       "confidence": 0.8,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -129,7 +129,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -147,7 +147,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -165,7 +165,7 @@
       "deleted_in": "9ff3a29a72c0885366017b5379608554592b7e97",
       "live_alternative": null,
       "confidence": 0.8,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -183,7 +183,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -201,7 +201,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "freeCodeCamp/freeCodeCamp",
@@ -219,7 +219,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "e8e4bb8593b161f32202b0600651fdcbb50422fd"
+      "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
     },
     {
       "repo": "openclaw/openclaw",
@@ -238,7 +238,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-resolve-runner-profile.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -257,7 +257,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/release-context.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -276,7 +276,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-build-manifest.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -295,7 +295,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-adaptive-priors.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -314,7 +314,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/detect-private-keys.mts",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -333,7 +333,7 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -352,7 +352,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-production-audit.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -371,7 +371,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/macos-native-runtime-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -390,7 +390,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-collect-checks.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -408,7 +408,7 @@
       "deleted_in": "c70aee247e831d21895f5ea3dda7497c50af0721",
       "live_alternative": null,
       "confidence": 0.9,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -427,7 +427,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-install-ui-media.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -446,7 +446,7 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/git-owner/owner.py",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -465,7 +465,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/process-memory.mts",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -484,7 +484,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-npm-lock-admission.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -503,7 +503,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-check-shard.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -521,7 +521,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-static-step.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -539,7 +539,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-additional-checks.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -557,7 +557,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/swift-toolchain.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -575,7 +575,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/ci-ios-smoke-plan.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -593,7 +593,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/swift-build-cache-metadata.py",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -611,7 +611,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-xcodebuild.py",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -629,13 +629,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ios-screenshot-evidence.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 6639,
+      "line": 6640,
       "ref": "../../.ci-harness/scripts/ci-collect-checks.sh",
       "path": ".ci-harness/scripts/ci-collect-checks.sh",
       "context": "job android",
@@ -647,13 +647,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-collect-checks.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 6838,
+      "line": 6841,
       "ref": ".ci-harness/.github/actions/setup-android-toolchain/install-packages.sh",
       "path": ".ci-harness/.github/actions/setup-android-toolchain/install-packages.sh",
       "context": "job android-access-native",
@@ -665,13 +665,13 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/setup-android-toolchain/install-packages.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 7056,
+      "line": 7059,
       "ref": ".ci-harness/scripts/lib/release-upgrade-baseline.mjs",
       "path": ".ci-harness/scripts/lib/release-upgrade-baseline.mjs",
       "context": "job docker-seed-e2e",
@@ -683,13 +683,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/release-upgrade-baseline.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 7068,
+      "line": 7071,
       "ref": "./.ci-harness/scripts/lib/upgrade-survivor-policy.mjs",
       "path": ".ci-harness/scripts/lib/upgrade-survivor-policy.mjs",
       "context": "job docker-seed-e2e",
@@ -701,7 +701,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/upgrade-survivor-policy.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -719,7 +719,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -737,7 +737,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/relay-build-limit-warnings.mts",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -755,7 +755,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -773,13 +773,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/docker-release.yml",
-      "line": 368,
+      "line": 369,
       "ref": "workflow-source/scripts/verify-authorized-beta-focused-candidate.mjs",
       "path": "workflow-source/scripts/verify-authorized-beta-focused-candidate.mjs",
       "context": "job publish",
@@ -791,13 +791,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/verify-authorized-beta-focused-candidate.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/docker-release.yml",
-      "line": 370,
+      "line": 371,
       "ref": "workflow-source/scripts/validate-authorized-beta-focused-evidence.mts",
       "path": "workflow-source/scripts/validate-authorized-beta-focused-evidence.mts",
       "context": "job publish",
@@ -809,13 +809,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/validate-authorized-beta-focused-evidence.mts",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/docker-release.yml",
-      "line": 388,
+      "line": 389,
       "ref": "workflow-source/scripts/release-ci-summary.mjs",
       "path": "workflow-source/scripts/release-ci-summary.mjs",
       "context": "job publish",
@@ -827,7 +827,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/release-ci-summary.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -845,7 +845,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -863,7 +863,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/check-docs-mdx.mts",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -881,7 +881,7 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -899,7 +899,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/full-release-publication-contract.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -917,7 +917,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/release-tooling-identity.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -935,7 +935,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/github/resolve-openclaw-ref.sh",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "openclaw/openclaw",
@@ -953,7 +953,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/full-release-candidate-contract.mjs",
       "confidence": 0.8,
-      "head_sha": "5be673f4bd476b67b5af9df1761183444c88628a"
+      "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
     },
     {
       "repo": "affaan-m/ECC",
@@ -1745,7 +1745,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1763,7 +1763,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1782,7 +1782,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci/check_macos_notary_auth.py",
       "confidence": 0.8,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1801,7 +1801,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/releases/pick_tags.py",
       "confidence": 0.8,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1819,7 +1819,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
       "confidence": 0.55,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1837,7 +1837,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
       "confidence": 0.55,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1855,7 +1855,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/macos-bundle-updates.md",
       "confidence": 0.55,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1873,7 +1873,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/stable-releases.md",
       "confidence": 0.55,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1891,7 +1891,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/pm-audit-status.md",
       "confidence": 0.55,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1909,7 +1909,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/reference/package-management.md",
       "confidence": 0.55,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1927,7 +1927,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/reference/package-management.md",
       "confidence": 0.55,
-      "head_sha": "82c4cc63358bcd99e36711ad8a3f100f6f3588aa"
+      "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
     },
     {
       "repo": "torvalds/linux",
@@ -1946,7 +1946,7 @@
       "deleted_in": "22ef8a263c17f02176e3a322b76da07411092c17",
       "live_alternative": "tools/net/ynl/tests/ethtool.py",
       "confidence": 0.9,
-      "head_sha": "19ccdec18fd37b0d8444f1eccf231f2e344450a2"
+      "head_sha": "a79543c10b2022bbe6bc557a4c2f945f3b959e9e"
     },
     {
       "repo": "react/react",
@@ -2093,7 +2093,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2111,7 +2111,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2129,7 +2129,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2147,7 +2147,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2165,7 +2165,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2183,7 +2183,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2202,7 +2202,7 @@
       "deleted_in": null,
       "live_alternative": "packages/cli-rs/parity/machines/plugins.test.tsx",
       "confidence": 0.75,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2221,7 +2221,7 @@
       "deleted_in": null,
       "live_alternative": "packages/plugins/figma/skills/figma-generate-library/references/token-creation.md",
       "confidence": 0.55,
-      "head_sha": "a71447e7e9a237b768cffeb7eb1a5974000a3c9e"
+      "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -2239,7 +2239,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "25528c1c5e872a67638ddabebeffc331f6d77db2"
+      "head_sha": "f9f78beab42ab2d645514b072b978137822a5146"
     },
     {
       "repo": "n8n-io/n8n",
@@ -2257,7 +2257,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "ab16afb7b2ebaf6a49ea910bc0edfc7e60904b80"
+      "head_sha": "06cd6372c4a502112bb95f6bad34e3853d2e1c6d"
     },
     {
       "repo": "n8n-io/n8n",
@@ -2275,7 +2275,7 @@
       "deleted_in": null,
       "live_alternative": ".github/pull_request_template.md",
       "confidence": 0.55,
-      "head_sha": "ab16afb7b2ebaf6a49ea910bc0edfc7e60904b80"
+      "head_sha": "06cd6372c4a502112bb95f6bad34e3853d2e1c6d"
     },
     {
       "repo": "stablyai/orca",
@@ -2294,7 +2294,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2313,7 +2313,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/versioning/adhoc-build-version.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2332,7 +2332,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2351,7 +2351,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2370,7 +2370,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2389,7 +2389,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2408,7 +2408,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2427,7 +2427,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2446,7 +2446,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/versioning/hourly-build-version.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2465,13 +2465,13 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/node-server-tests.yml",
-      "line": 358,
+      "line": 359,
       "ref": "config/scripts/build-windows-process-tree-addon.mjs",
       "path": "config/scripts/build-windows-process-tree-addon.mjs",
       "context": "job persistence",
@@ -2484,13 +2484,13 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/native-build/windows/build-windows-process-tree-addon.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/node-server-tests.yml",
-      "line": 361,
+      "line": 362,
       "ref": "./config/scripts/windows-process-tree-creation-time.cjs",
       "path": "config/scripts/windows-process-tree-creation-time.cjs",
       "context": "job persistence",
@@ -2503,13 +2503,13 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/native-build/windows/windows-process-tree-creation-time.cjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/node-server-tests.yml",
-      "line": 469,
+      "line": 470,
       "ref": "config/scripts/build-windows-security-addon.mjs",
       "path": "config/scripts/build-windows-security-addon.mjs",
       "context": "job persistence",
@@ -2522,13 +2522,13 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/native-build/windows/build-windows-security-addon.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/node-server-tests.yml",
-      "line": 499,
+      "line": 500,
       "ref": "config/scripts/build-orcad-template.mjs",
       "path": "config/scripts/build-orcad-template.mjs",
       "context": "job persistence",
@@ -2541,13 +2541,13 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/orcad-distribution/template/build-orcad-template.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/node-server-tests.yml",
-      "line": 740,
+      "line": 741,
       "ref": "config/scripts/build-orcad-prebuilds.mjs",
       "path": "config/scripts/build-orcad-prebuilds.mjs",
       "context": "job linux_glibc_floor",
@@ -2560,13 +2560,13 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/orcad-distribution/prebuilds/build-orcad-prebuilds.mjs",
       "confidence": 0.99,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/node-server-tests.yml",
-      "line": 1075,
+      "line": 1081,
       "ref": "config/scripts/merge-orcad-prebuilds.mjs",
       "path": "config/scripts/merge-orcad-prebuilds.mjs",
       "context": "job desktop_template",
@@ -2578,7 +2578,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/prebuilds/merge-orcad-prebuilds.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2596,7 +2596,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs",
       "confidence": 0.7,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2614,7 +2614,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/electron-installation/platform-layout/install-electron-package-binary.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2632,7 +2632,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2650,7 +2650,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2668,7 +2668,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2686,7 +2686,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2704,7 +2704,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "stablyai/orca",
@@ -2722,7 +2722,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "97886199a0a6386d42e543eb2a8de6a6527d3a44"
+      "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -2740,7 +2740,7 @@
       "deleted_in": "43a0f254074dc5f18c00817ca969514de4202533",
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "5917e8118633e79c41ad5b66ee82856ce0fca4f9"
+      "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -2759,7 +2759,7 @@
       "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
       "live_alternative": "tensorflow/lite/g3doc/android/delegates/nnapi.md",
       "confidence": 0.75,
-      "head_sha": "5917e8118633e79c41ad5b66ee82856ce0fca4f9"
+      "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -2777,7 +2777,7 @@
       "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "5917e8118633e79c41ad5b66ee82856ce0fca4f9"
+      "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -2795,7 +2795,7 @@
       "deleted_in": "50b0cf2bd8e0dee902d9ca4e0cb45c9e0e743bd8",
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "5917e8118633e79c41ad5b66ee82856ce0fca4f9"
+      "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -2813,7 +2813,7 @@
       "deleted_in": "6c2bf6576321ad53ff1eb6d66b6efae2c93ef4e0",
       "live_alternative": null,
       "confidence": 0.55,
-      "head_sha": "5917e8118633e79c41ad5b66ee82856ce0fca4f9"
+      "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
     },
     {
       "repo": "trekhleb/javascript-algorithms",
@@ -2868,7 +2868,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -2886,7 +2886,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -2904,7 +2904,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -2922,7 +2922,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -2940,7 +2940,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -2958,7 +2958,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -2976,7 +2976,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -2994,7 +2994,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3012,7 +3012,7 @@
       "deleted_in": null,
       "live_alternative": "build/next/nls-plugin.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3030,7 +3030,7 @@
       "deleted_in": null,
       "live_alternative": "LICENSE.txt",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3048,7 +3048,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/assets/prompts/skills/agent-customization/references/hooks.md",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3066,7 +3066,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/test/pipeline/test/fixtures/config.json",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3084,7 +3084,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/expectedEditCaptureController.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3102,7 +3102,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/node/debugRecorder.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3120,7 +3120,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/inlineEditDebugComponent.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3138,7 +3138,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/nesFeedbackSubmitter.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3156,7 +3156,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/common/observableWorkspaceRecordingReplayer.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3174,7 +3174,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/test/simulation/inlineEdit/inlineEditTester.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "microsoft/vscode",
@@ -3192,7 +3192,7 @@
       "deleted_in": null,
       "live_alternative": "src/vs/platform/agentHost/node/claude/claudeAgent.ts",
       "confidence": 0.55,
-      "head_sha": "50f2ece3836710c3cb6ee8e8db6c0b25ffa92d5e"
+      "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
     },
     {
       "repo": "flutter/flutter",
@@ -3210,7 +3210,7 @@
       "deleted_in": null,
       "live_alternative": "dev/bots/suite_runners/run_android_hardware_smoke_tests.dart",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3228,7 +3228,7 @@
       "deleted_in": null,
       "live_alternative": "docs/contributing/Chat.md",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3246,7 +3246,7 @@
       "deleted_in": null,
       "live_alternative": "docs/contributing/Setting-up-the-Framework-development-environment.md",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3264,7 +3264,7 @@
       "deleted_in": null,
       "live_alternative": "engine/src/flutter/impeller/renderer/renderer_unittests.cc",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3282,7 +3282,7 @@
       "deleted_in": null,
       "live_alternative": "docs/engine/contributing/Setting-up-the-Engine-development-environment.md",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3300,7 +3300,7 @@
       "deleted_in": null,
       "live_alternative": "docs/platforms/android/Android-Platform-Views.md",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3318,7 +3318,7 @@
       "deleted_in": null,
       "live_alternative": "docs/engine/testing/Testing-the-engine.md",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3336,7 +3336,7 @@
       "deleted_in": null,
       "live_alternative": "engine/src/flutter/ci/builders/standalone/mac_ios_debug_unopt_sim_arm64.json",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "flutter/flutter",
@@ -3354,703 +3354,7 @@
       "deleted_in": null,
       "live_alternative": "packages/flutter_tools/test/general.shard/android/gradle_utils_test.dart",
       "confidence": 0.55,
-      "head_sha": "7cdce6072827c4f15dc1eb0e4477b6e7d80e21ce"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/add-model-like.yml",
-      "line": 71,
-      "ref": "tests/bert_new/test_modeling_bert_new.py",
-      "path": "tests/bert_new/test_modeling_bert_new.py",
-      "context": "job run_tests_templates_like",
-      "evidence": [
-        ".github/workflows/add-model-like.yml job 'run_tests_templates_like' runs 'tests/bert_new/test_modeling_bert_new.py' (working-directory: .)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/sglang-ci-caller.yml",
-      "line": 246,
-      "ref": "python/sglang/srt/configs/deepseek_ocr.py",
-      "path": "python/sglang/srt/configs/deepseek_ocr.py",
-      "context": "job sglang-inference",
-      "evidence": [
-        ".github/workflows/sglang-ci-caller.yml job 'sglang-inference' runs 'python/sglang/srt/configs/deepseek_ocr.py' (working-directory: ${{ github.workspace }}/sglang)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 104,
-      "ref": "tests/models/multimodal/test_mapping.py",
-      "path": "vllm/tests/models/multimodal/test_mapping.py",
-      "context": "job vllm-test-examples",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'tests/models/multimodal/test_mapping.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 109,
-      "ref": "examples/basic/offline_inference/chat.py",
-      "path": "vllm/examples/basic/offline_inference/chat.py",
-      "context": "job vllm-test-examples",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'examples/basic/offline_inference/chat.py' (working-directory: vllm)",
-        "same file name exists at src/transformers/cli/chat.py",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": "src/transformers/cli/chat.py",
-      "confidence": 0.8,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 114,
-      "ref": "examples/generate/multimodal/vision_language_offline.py",
-      "path": "vllm/examples/generate/multimodal/vision_language_offline.py",
-      "context": "job vllm-test-examples",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'examples/generate/multimodal/vision_language_offline.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 119,
-      "ref": "examples/generate/multimodal/audio_language_offline.py",
-      "path": "vllm/examples/generate/multimodal/audio_language_offline.py",
-      "context": "job vllm-test-examples",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'examples/generate/multimodal/audio_language_offline.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 366,
-      "ref": "tests/models/multimodal/processing/test_tensor_schema.py",
-      "path": "vllm/tests/models/multimodal/processing/test_tensor_schema.py",
-      "context": "job vllm-test-multimodal-processing",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-multimodal-processing' runs 'tests/models/multimodal/processing/test_tensor_schema.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 422,
-      "ref": "tests/tokenizers_/test_hf.py",
-      "path": "vllm/tests/tokenizers_/test_hf.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_hf.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 423,
-      "ref": "tests/tokenizers_/test_basic.py",
-      "path": "vllm/tests/tokenizers_/test_basic.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_basic.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 424,
-      "ref": "tests/tokenizers_/test_detokenize.py",
-      "path": "vllm/tests/tokenizers_/test_detokenize.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_detokenize.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 425,
-      "ref": "tests/tokenizers_/test_registry.py",
-      "path": "vllm/tests/tokenizers_/test_registry.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_registry.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 426,
-      "ref": "tests/renderers/test_hf.py",
-      "path": "vllm/tests/renderers/test_hf.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_hf.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 427,
-      "ref": "tests/renderers/test_kimi_k3.py",
-      "path": "vllm/tests/renderers/test_kimi_k3.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_kimi_k3.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 428,
-      "ref": "tests/renderers/test_token_offsets.py",
-      "path": "vllm/tests/renderers/test_token_offsets.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_token_offsets.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 429,
-      "ref": "tests/renderers/test_tokenizer_pool.py",
-      "path": "vllm/tests/renderers/test_tokenizer_pool.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_tokenizer_pool.py' (working-directory: vllm)",
-        "no commit on the default branch ever touched this path"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 430,
-      "ref": "tests/renderers/test_numpy_embedding_byteorder.py",
-      "path": "vllm/tests/renderers/test_numpy_embedding_byteorder.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_numpy_embedding_byteorder.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 431,
-      "ref": "tests/renderers/chat_utils/test_prompt_embeds.py",
-      "path": "vllm/tests/renderers/chat_utils/test_prompt_embeds.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/chat_utils/test_prompt_embeds.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 437,
-      "ref": "transformers_utils/test_utils.py",
-      "path": "vllm/transformers_utils/test_utils.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'transformers_utils/test_utils.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 441,
-      "ref": "tests/transformers_utils/test_utils.py",
-      "path": "vllm/tests/transformers_utils/test_utils.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/transformers_utils/test_utils.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 442,
-      "ref": "tests/transformers_utils/test_repo_utils.py",
-      "path": "vllm/tests/transformers_utils/test_repo_utils.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/transformers_utils/test_repo_utils.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 443,
-      "ref": "tests/config/test_model_arch_config.py",
-      "path": "vllm/tests/config/test_model_arch_config.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_model_arch_config.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 444,
-      "ref": "tests/config/test_config_generation.py",
-      "path": "vllm/tests/config/test_config_generation.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_config_generation.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 445,
-      "ref": "tests/config/test_bailing_mtp_config.py",
-      "path": "vllm/tests/config/test_bailing_mtp_config.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_bailing_mtp_config.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 446,
-      "ref": "tests/config/test_step5_mtp_config.py",
-      "path": "vllm/tests/config/test_step5_mtp_config.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_step5_mtp_config.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 454,
-      "ref": "tests/test_config.py",
-      "path": "vllm/tests/test_config.py",
-      "context": "job vllm-test-tokenizers-configs",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/test_config.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 517,
-      "ref": "tests/v1/e2e/test_cpu_linear_attn_chunked_prefix.py",
-      "path": "vllm/tests/v1/e2e/test_cpu_linear_attn_chunked_prefix.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/v1/e2e/test_cpu_linear_attn_chunked_prefix.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 531,
-      "ref": "tests/models/multimodal/pooling/test_clip.py",
-      "path": "vllm/tests/models/multimodal/pooling/test_clip.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/multimodal/pooling/test_clip.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 531,
-      "ref": "tests/models/multimodal/pooling/test_siglip.py",
-      "path": "vllm/tests/models/multimodal/pooling/test_siglip.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/multimodal/pooling/test_siglip.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 541,
-      "ref": "tests/models/language/generation/test_common.py",
-      "path": "vllm/tests/models/language/generation/test_common.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/generation/test_common.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 627,
-      "ref": "tests/models/language/pooling/test_token_classification.py",
-      "path": "vllm/tests/models/language/pooling/test_token_classification.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_token_classification.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 628,
-      "ref": "tests/models/language/pooling/test_multilabel_classification_support.py",
-      "path": "vllm/tests/models/language/pooling/test_multilabel_classification_support.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_multilabel_classification_support.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 629,
-      "ref": "tests/models/language/pooling/test_head_dtype.py",
-      "path": "vllm/tests/models/language/pooling/test_head_dtype.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_head_dtype.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 630,
-      "ref": "tests/models/language/pooling/test_all_pooling_plus_chunked_prefill.py",
-      "path": "vllm/tests/models/language/pooling/test_all_pooling_plus_chunked_prefill.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_all_pooling_plus_chunked_prefill.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 631,
-      "ref": "tests/models/language/pooling/test_auto_prefix_cache_support.py",
-      "path": "vllm/tests/models/language/pooling/test_auto_prefix_cache_support.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_auto_prefix_cache_support.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 644,
-      "ref": "tests/models/language/pooling/test_embedding.py",
-      "path": "vllm/tests/models/language/pooling/test_embedding.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_embedding.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 645,
-      "ref": "tests/models/language/pooling/test_classification.py",
-      "path": "vllm/tests/models/language/pooling/test_classification.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_classification.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 646,
-      "ref": "tests/models/language/pooling/test_multi_vector_retrieval.py",
-      "path": "vllm/tests/models/language/pooling/test_multi_vector_retrieval.py",
-      "context": "job vllm-test-hf-comparison",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_multi_vector_retrieval.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 752,
-      "ref": "tests/v1/structured_output/test_backend_xgrammar.py",
-      "path": "vllm/tests/v1/structured_output/test_backend_xgrammar.py",
-      "context": "job vllm-test-tokenizer-features",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizer-features' runs 'tests/v1/structured_output/test_backend_xgrammar.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 753,
-      "ref": "tests/v1/structured_output/test_backend_xgrammar_lark.py",
-      "path": "vllm/tests/v1/structured_output/test_backend_xgrammar_lark.py",
-      "context": "job vllm-test-tokenizer-features",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizer-features' runs 'tests/v1/structured_output/test_backend_xgrammar_lark.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
-    },
-    {
-      "repo": "huggingface/transformers",
-      "kind": "ci",
-      "file": ".github/workflows/vllm-ci-caller.yml",
-      "line": 754,
-      "ref": "tests/v1/structured_output/test_backend_xgrammar_stop_tokens.py",
-      "path": "vllm/tests/v1/structured_output/test_backend_xgrammar_stop_tokens.py",
-      "context": "job vllm-test-tokenizer-features",
-      "evidence": [
-        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizer-features' runs 'tests/v1/structured_output/test_backend_xgrammar_stop_tokens.py' (working-directory: vllm)"
-      ],
-      "recovery_sha": null,
-      "deleted_in": null,
-      "live_alternative": null,
-      "confidence": 0.7,
-      "head_sha": "c23aa74ff04364e6fcf88e97c5a4a256f0bbeb70"
+      "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4069,7 +3373,7 @@
       "deleted_in": null,
       "live_alternative": "cli/scripts/run-python.mjs",
       "confidence": 0.75,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4088,7 +3392,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/validate-csv.py",
       "confidence": 0.75,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4106,7 +3410,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4125,7 +3429,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/validate-agent-guide.py",
       "confidence": 0.75,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4144,7 +3448,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/generate-catalog-summary.py",
       "confidence": 0.75,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4163,7 +3467,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/evaluate-relevance.py",
       "confidence": 0.75,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4182,7 +3486,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/smoke-domains.sh",
       "confidence": 0.75,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4201,7 +3505,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/smoke-stacks.sh",
       "confidence": 0.75,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4219,7 +3523,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4237,7 +3541,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -4255,7 +3559,703 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "ac914674f125a7db527ce23a5070269ba045ad3f"
+      "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/add-model-like.yml",
+      "line": 71,
+      "ref": "tests/bert_new/test_modeling_bert_new.py",
+      "path": "tests/bert_new/test_modeling_bert_new.py",
+      "context": "job run_tests_templates_like",
+      "evidence": [
+        ".github/workflows/add-model-like.yml job 'run_tests_templates_like' runs 'tests/bert_new/test_modeling_bert_new.py' (working-directory: .)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/sglang-ci-caller.yml",
+      "line": 246,
+      "ref": "python/sglang/srt/configs/deepseek_ocr.py",
+      "path": "python/sglang/srt/configs/deepseek_ocr.py",
+      "context": "job sglang-inference",
+      "evidence": [
+        ".github/workflows/sglang-ci-caller.yml job 'sglang-inference' runs 'python/sglang/srt/configs/deepseek_ocr.py' (working-directory: ${{ github.workspace }}/sglang)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 104,
+      "ref": "tests/models/multimodal/test_mapping.py",
+      "path": "vllm/tests/models/multimodal/test_mapping.py",
+      "context": "job vllm-test-examples",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'tests/models/multimodal/test_mapping.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 109,
+      "ref": "examples/basic/offline_inference/chat.py",
+      "path": "vllm/examples/basic/offline_inference/chat.py",
+      "context": "job vllm-test-examples",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'examples/basic/offline_inference/chat.py' (working-directory: vllm)",
+        "same file name exists at src/transformers/cli/chat.py",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": "src/transformers/cli/chat.py",
+      "confidence": 0.8,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 114,
+      "ref": "examples/generate/multimodal/vision_language_offline.py",
+      "path": "vllm/examples/generate/multimodal/vision_language_offline.py",
+      "context": "job vllm-test-examples",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'examples/generate/multimodal/vision_language_offline.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 119,
+      "ref": "examples/generate/multimodal/audio_language_offline.py",
+      "path": "vllm/examples/generate/multimodal/audio_language_offline.py",
+      "context": "job vllm-test-examples",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-examples' runs 'examples/generate/multimodal/audio_language_offline.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 366,
+      "ref": "tests/models/multimodal/processing/test_tensor_schema.py",
+      "path": "vllm/tests/models/multimodal/processing/test_tensor_schema.py",
+      "context": "job vllm-test-multimodal-processing",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-multimodal-processing' runs 'tests/models/multimodal/processing/test_tensor_schema.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 422,
+      "ref": "tests/tokenizers_/test_hf.py",
+      "path": "vllm/tests/tokenizers_/test_hf.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_hf.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 423,
+      "ref": "tests/tokenizers_/test_basic.py",
+      "path": "vllm/tests/tokenizers_/test_basic.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_basic.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 424,
+      "ref": "tests/tokenizers_/test_detokenize.py",
+      "path": "vllm/tests/tokenizers_/test_detokenize.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_detokenize.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 425,
+      "ref": "tests/tokenizers_/test_registry.py",
+      "path": "vllm/tests/tokenizers_/test_registry.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/tokenizers_/test_registry.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 426,
+      "ref": "tests/renderers/test_hf.py",
+      "path": "vllm/tests/renderers/test_hf.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_hf.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 427,
+      "ref": "tests/renderers/test_kimi_k3.py",
+      "path": "vllm/tests/renderers/test_kimi_k3.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_kimi_k3.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 428,
+      "ref": "tests/renderers/test_token_offsets.py",
+      "path": "vllm/tests/renderers/test_token_offsets.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_token_offsets.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 429,
+      "ref": "tests/renderers/test_tokenizer_pool.py",
+      "path": "vllm/tests/renderers/test_tokenizer_pool.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_tokenizer_pool.py' (working-directory: vllm)",
+        "no commit on the default branch ever touched this path"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 430,
+      "ref": "tests/renderers/test_numpy_embedding_byteorder.py",
+      "path": "vllm/tests/renderers/test_numpy_embedding_byteorder.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/test_numpy_embedding_byteorder.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 431,
+      "ref": "tests/renderers/chat_utils/test_prompt_embeds.py",
+      "path": "vllm/tests/renderers/chat_utils/test_prompt_embeds.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/renderers/chat_utils/test_prompt_embeds.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 437,
+      "ref": "transformers_utils/test_utils.py",
+      "path": "vllm/transformers_utils/test_utils.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'transformers_utils/test_utils.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 441,
+      "ref": "tests/transformers_utils/test_utils.py",
+      "path": "vllm/tests/transformers_utils/test_utils.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/transformers_utils/test_utils.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 442,
+      "ref": "tests/transformers_utils/test_repo_utils.py",
+      "path": "vllm/tests/transformers_utils/test_repo_utils.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/transformers_utils/test_repo_utils.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 443,
+      "ref": "tests/config/test_model_arch_config.py",
+      "path": "vllm/tests/config/test_model_arch_config.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_model_arch_config.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 444,
+      "ref": "tests/config/test_config_generation.py",
+      "path": "vllm/tests/config/test_config_generation.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_config_generation.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 445,
+      "ref": "tests/config/test_bailing_mtp_config.py",
+      "path": "vllm/tests/config/test_bailing_mtp_config.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_bailing_mtp_config.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 446,
+      "ref": "tests/config/test_step5_mtp_config.py",
+      "path": "vllm/tests/config/test_step5_mtp_config.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/config/test_step5_mtp_config.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 454,
+      "ref": "tests/test_config.py",
+      "path": "vllm/tests/test_config.py",
+      "context": "job vllm-test-tokenizers-configs",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizers-configs' runs 'tests/test_config.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 517,
+      "ref": "tests/v1/e2e/test_cpu_linear_attn_chunked_prefix.py",
+      "path": "vllm/tests/v1/e2e/test_cpu_linear_attn_chunked_prefix.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/v1/e2e/test_cpu_linear_attn_chunked_prefix.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 531,
+      "ref": "tests/models/multimodal/pooling/test_clip.py",
+      "path": "vllm/tests/models/multimodal/pooling/test_clip.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/multimodal/pooling/test_clip.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 531,
+      "ref": "tests/models/multimodal/pooling/test_siglip.py",
+      "path": "vllm/tests/models/multimodal/pooling/test_siglip.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/multimodal/pooling/test_siglip.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 541,
+      "ref": "tests/models/language/generation/test_common.py",
+      "path": "vllm/tests/models/language/generation/test_common.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/generation/test_common.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 627,
+      "ref": "tests/models/language/pooling/test_token_classification.py",
+      "path": "vllm/tests/models/language/pooling/test_token_classification.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_token_classification.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 628,
+      "ref": "tests/models/language/pooling/test_multilabel_classification_support.py",
+      "path": "vllm/tests/models/language/pooling/test_multilabel_classification_support.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_multilabel_classification_support.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 629,
+      "ref": "tests/models/language/pooling/test_head_dtype.py",
+      "path": "vllm/tests/models/language/pooling/test_head_dtype.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_head_dtype.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 630,
+      "ref": "tests/models/language/pooling/test_all_pooling_plus_chunked_prefill.py",
+      "path": "vllm/tests/models/language/pooling/test_all_pooling_plus_chunked_prefill.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_all_pooling_plus_chunked_prefill.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 631,
+      "ref": "tests/models/language/pooling/test_auto_prefix_cache_support.py",
+      "path": "vllm/tests/models/language/pooling/test_auto_prefix_cache_support.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_auto_prefix_cache_support.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 644,
+      "ref": "tests/models/language/pooling/test_embedding.py",
+      "path": "vllm/tests/models/language/pooling/test_embedding.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_embedding.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 645,
+      "ref": "tests/models/language/pooling/test_classification.py",
+      "path": "vllm/tests/models/language/pooling/test_classification.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_classification.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 646,
+      "ref": "tests/models/language/pooling/test_multi_vector_retrieval.py",
+      "path": "vllm/tests/models/language/pooling/test_multi_vector_retrieval.py",
+      "context": "job vllm-test-hf-comparison",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-hf-comparison' runs 'tests/models/language/pooling/test_multi_vector_retrieval.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 752,
+      "ref": "tests/v1/structured_output/test_backend_xgrammar.py",
+      "path": "vllm/tests/v1/structured_output/test_backend_xgrammar.py",
+      "context": "job vllm-test-tokenizer-features",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizer-features' runs 'tests/v1/structured_output/test_backend_xgrammar.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 753,
+      "ref": "tests/v1/structured_output/test_backend_xgrammar_lark.py",
+      "path": "vllm/tests/v1/structured_output/test_backend_xgrammar_lark.py",
+      "context": "job vllm-test-tokenizer-features",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizer-features' runs 'tests/v1/structured_output/test_backend_xgrammar_lark.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
+    },
+    {
+      "repo": "huggingface/transformers",
+      "kind": "ci",
+      "file": ".github/workflows/vllm-ci-caller.yml",
+      "line": 754,
+      "ref": "tests/v1/structured_output/test_backend_xgrammar_stop_tokens.py",
+      "path": "vllm/tests/v1/structured_output/test_backend_xgrammar_stop_tokens.py",
+      "context": "job vllm-test-tokenizer-features",
+      "evidence": [
+        ".github/workflows/vllm-ci-caller.yml job 'vllm-test-tokenizer-features' runs 'tests/v1/structured_output/test_backend_xgrammar_stop_tokens.py' (working-directory: vllm)"
+      ],
+      "recovery_sha": null,
+      "deleted_in": null,
+      "live_alternative": null,
+      "confidence": 0.7,
+      "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
     },
     {
       "repo": "langgenius/dify",
@@ -4274,7 +4274,7 @@
       "deleted_in": null,
       "live_alternative": "connectors/agent-plugin/scripts/dify_server.py",
       "confidence": 0.8,
-      "head_sha": "8a414716432b00035be7b6e367565ca5d3d02382"
+      "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
     },
     {
       "repo": "langgenius/dify",
@@ -4292,7 +4292,7 @@
       "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
       "live_alternative": null,
       "confidence": 0.9,
-      "head_sha": "8a414716432b00035be7b6e367565ca5d3d02382"
+      "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
     },
     {
       "repo": "langgenius/dify",
@@ -4310,7 +4310,7 @@
       "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
       "live_alternative": null,
       "confidence": 0.9,
-      "head_sha": "8a414716432b00035be7b6e367565ca5d3d02382"
+      "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
     },
     {
       "repo": "langgenius/dify",
@@ -4328,7 +4328,7 @@
       "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
       "live_alternative": null,
       "confidence": 0.9,
-      "head_sha": "8a414716432b00035be7b6e367565ca5d3d02382"
+      "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
     },
     {
       "repo": "langflow-ai/langflow",
@@ -4479,7 +4479,7 @@
       "deleted_in": null,
       "live_alternative": "main.py",
       "confidence": 0.8,
-      "head_sha": "d51e0b502e359624dcd56175097055a8d8080158"
+      "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4498,7 +4498,7 @@
       "deleted_in": null,
       "live_alternative": ".ci/update_windows/update.py",
       "confidence": 0.8,
-      "head_sha": "d51e0b502e359624dcd56175097055a8d8080158"
+      "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4517,7 +4517,7 @@
       "deleted_in": null,
       "live_alternative": "main.py",
       "confidence": 0.8,
-      "head_sha": "d51e0b502e359624dcd56175097055a8d8080158"
+      "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4536,7 +4536,7 @@
       "deleted_in": null,
       "live_alternative": "main.py",
       "confidence": 0.8,
-      "head_sha": "d51e0b502e359624dcd56175097055a8d8080158"
+      "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4555,7 +4555,7 @@
       "deleted_in": null,
       "live_alternative": ".ci/update_windows/update.py",
       "confidence": 0.8,
-      "head_sha": "d51e0b502e359624dcd56175097055a8d8080158"
+      "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
     }
   ]
 }
