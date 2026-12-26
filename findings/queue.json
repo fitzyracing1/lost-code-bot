@@ -5,7 +5,7 @@
       "id": "01cfae63c531",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -22,14 +22,13 @@
         "path": "packages/api/remote-access/lib/index.js",
         "context": "package.json main",
         "evidence": [
-          "packages/api/remote-access/package.json \"main\" points to lib/index.js",
-          "no commit on the default branch ever touched this path"
+          "packages/api/remote-access/package.json \"main\" points to lib/index.js"
         ],
         "recovery_sha": null,
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "02f5af930d1b": {
@@ -98,7 +97,7 @@
       "id": "054de9b1e75a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -122,14 +121,14 @@
         "deleted_in": null,
         "live_alternative": "packages/cli/dev/vite.ts",
         "confidence": 0.65,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "05556444a83f": {
       "id": "05556444a83f",
       "state": "new",
       "first_seen": "2026-11-18T09:27:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-18T09:27:04Z",
@@ -153,14 +152,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "070be19cda5e": {
       "id": "070be19cda5e",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -317,11 +316,41 @@
         "head_sha": "9e7a0955611d0ce6ad198b8b750cbb90ee1d120b"
       }
     },
+    "09d8ad90020d": {
+      "id": "09d8ad90020d",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-fit/package.json",
+        "line": 6,
+        "ref": "lib/addon-fit.js",
+        "path": "src/packages/xterm/addons/addon-fit/lib/addon-fit.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-fit/package.json \"main\" points to lib/addon-fit.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "0aa9d71b2a2b": {
       "id": "0aa9d71b2a2b",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -345,14 +374,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "0ba7e0115b4d": {
       "id": "0ba7e0115b4d",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -377,14 +406,44 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
+    "0c24b91e31c6": {
+      "id": "0c24b91e31c6",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-image/package.json",
+        "line": 7,
+        "ref": "lib/addon-image.mjs",
+        "path": "src/packages/xterm/addons/addon-image/lib/addon-image.mjs",
+        "context": "package.json module",
+        "evidence": [
+          "src/packages/xterm/addons/addon-image/package.json \"module\" points to lib/addon-image.mjs"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "0cb96a4224ea": {
       "id": "0cb96a4224ea",
       "state": "new",
       "first_seen": "2026-11-06T09:24:37Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-06T09:24:37Z",
@@ -408,14 +467,14 @@
         "deleted_in": null,
         "live_alternative": "engine/src/flutter/ci/builders/standalone/mac_ios_debug_unopt_sim_arm64.json",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "0d2b33ad621f": {
       "id": "0d2b33ad621f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -440,7 +499,37 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-npm-lock-admission.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
+      }
+    },
+    "0e60c95c333f": {
+      "id": "0e60c95c333f",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-web-links/package.json",
+        "line": 6,
+        "ref": "lib/addon-web-links.js",
+        "path": "src/packages/xterm/addons/addon-web-links/lib/addon-web-links.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-web-links/package.json \"main\" points to lib/addon-web-links.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "0fbf4ec0a310": {
@@ -478,7 +567,7 @@
       "id": "108d0b224b74",
       "state": "new",
       "first_seen": "2026-12-14T09:34:03Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-14T09:34:03Z",
@@ -502,14 +591,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "11746b9fe11a": {
       "id": "11746b9fe11a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -578,7 +667,7 @@
       "id": "1540b7d55a3c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -602,14 +691,14 @@
         "deleted_in": null,
         "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "166f0558c40a": {
       "id": "166f0558c40a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -641,7 +730,7 @@
       "id": "170d34ecb094",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -672,7 +761,7 @@
       "id": "174be4b4a7a8",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -696,14 +785,14 @@
         "deleted_in": null,
         "live_alternative": "docs/engine/contributing/Setting-up-the-Engine-development-environment.md",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "1798118bddf7": {
       "id": "1798118bddf7",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -727,14 +816,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "17fca02b21be": {
       "id": "17fca02b21be",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -764,7 +853,7 @@
       "id": "186a8958b7cf",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -788,14 +877,14 @@
         "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
+        "head_sha": "6c17473eff776ce0f6cfbe4ea40b3fc61be973ec"
       }
     },
     "18ee9448da83": {
       "id": "18ee9448da83",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -888,7 +977,7 @@
       "id": "1a679e6b99d5",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -912,14 +1001,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "1ab2a5e37d88": {
       "id": "1ab2a5e37d88",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -943,14 +1032,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "1d8ffffaf98f": {
       "id": "1d8ffffaf98f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -962,26 +1051,26 @@
         "repo": "NousResearch/hermes-agent",
         "kind": "doc",
         "file": "apps/desktop/BUILDING.md",
-        "line": 264,
+        "line": 265,
         "ref": "../../docs/shared-bundle-builds.md#cache-ownership",
         "path": "docs/shared-bundle-builds.md",
         "context": "[cache-policy caveat](../../docs/shared-bundle-builds.md#cache-ownership)). A",
         "evidence": [
-          "apps/desktop/BUILDING.md:264 links to ../../docs/shared-bundle-builds.md#cache-ownership",
+          "apps/desktop/BUILDING.md:265 links to ../../docs/shared-bundle-builds.md#cache-ownership",
           "same file name exists at apps/docs/content/en/developer-guide/shared-bundle-builds.md"
         ],
         "recovery_sha": null,
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
         "confidence": 0.55,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "1e0748d2dfca": {
       "id": "1e0748d2dfca",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -1048,7 +1137,7 @@
       "id": "1eb570cfff74",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1065,21 +1154,20 @@
         "path": "packages/api/job-controller/lib/index.js",
         "context": "package.json main",
         "evidence": [
-          "packages/api/job-controller/package.json \"main\" points to lib/index.js",
-          "no commit on the default branch ever touched this path"
+          "packages/api/job-controller/package.json \"main\" points to lib/index.js"
         ],
         "recovery_sha": null,
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "1ee3d066f1ed": {
       "id": "1ee3d066f1ed",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -1109,7 +1197,7 @@
       "id": "202dd28f2f5c",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -1171,7 +1259,7 @@
       "id": "20aba0b2f856",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -1195,14 +1283,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "214cb444215d": {
       "id": "214cb444215d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1225,14 +1313,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "22cff6d79437": {
       "id": "22cff6d79437",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -1257,7 +1345,7 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "22dfa662f099": {
@@ -1327,7 +1415,7 @@
       "id": "2563f987fd31",
       "state": "new",
       "first_seen": "2026-11-07T09:24:41Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-07T09:24:41Z",
@@ -1351,14 +1439,14 @@
         "deleted_in": null,
         "live_alternative": "dev/bots/suite_runners/run_android_hardware_smoke_tests.dart",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "25b72eaa60ef": {
       "id": "25b72eaa60ef",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1382,14 +1470,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "2645546e8b2c": {
       "id": "2645546e8b2c",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -1401,7 +1489,7 @@
         "repo": "stablyai/orca",
         "kind": "ci",
         "file": ".github/workflows/node-server-tests.yml",
-        "line": 359,
+        "line": 366,
         "ref": "config/scripts/build-windows-process-tree-addon.mjs",
         "path": "config/scripts/build-windows-process-tree-addon.mjs",
         "context": "job persistence",
@@ -1414,7 +1502,7 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/native-build/windows/build-windows-process-tree-addon.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "2649fccc027f": {
@@ -1483,7 +1571,7 @@
       "id": "27da8b09d41a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1507,14 +1595,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "292e9cef83a5": {
       "id": "292e9cef83a5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1538,14 +1626,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/check-docs-mdx.mts",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "2c6a57a7ccbe": {
       "id": "2c6a57a7ccbe",
       "state": "new",
       "first_seen": "2026-10-30T09:27:03Z",
-      "last_seen": "2026-11-24T09:25:42Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-30T09:27:03Z",
@@ -1569,7 +1657,7 @@
         "deleted_in": null,
         "live_alternative": "src/vs/platform/agentHost/common/pendingRequestRegistry.ts",
         "confidence": 0.55,
-        "head_sha": "5bf7053082ad104ad89c4a9bf2dbbd46a2b330f3"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "2cf2cf29efcd": {
@@ -1730,7 +1818,7 @@
       "id": "310e335058e9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1742,19 +1830,19 @@
         "repo": "NousResearch/hermes-agent",
         "kind": "doc",
         "file": "apps/desktop/BUILDING.md",
-        "line": 443,
+        "line": 446,
         "ref": "../../docs/macos-bundle-updates.md",
         "path": "docs/macos-bundle-updates.md",
         "context": "See [macOS bundle updates](../../docs/macos-bundle-updates.md) for feed validation",
         "evidence": [
-          "apps/desktop/BUILDING.md:443 links to ../../docs/macos-bundle-updates.md",
+          "apps/desktop/BUILDING.md:446 links to ../../docs/macos-bundle-updates.md",
           "same file name exists at apps/docs/content/en/developer-guide/macos-bundle-updates.md"
         ],
         "recovery_sha": null,
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/macos-bundle-updates.md",
         "confidence": 0.55,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "3173aae32ae2": {
@@ -1792,7 +1880,7 @@
       "id": "334da1587b3b",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -1816,14 +1904,14 @@
         "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
+        "head_sha": "24a24972b0decb0b7517b712b57c63ac408e0b27"
       }
     },
     "34bdc9d9b46c": {
       "id": "34bdc9d9b46c",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -1847,14 +1935,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "34e887eea650": {
       "id": "34e887eea650",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1878,7 +1966,7 @@
         "deleted_in": null,
         "live_alternative": "docs/engine/testing/Testing-the-engine.md",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "38163269801d": {
@@ -1916,7 +2004,7 @@
       "id": "38302bdc0ba5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -1941,7 +2029,7 @@
         "deleted_in": null,
         "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "38dc3951a048": {
@@ -2038,7 +2126,7 @@
       "id": "39fe6acda72c",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -2062,14 +2150,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "3a2605275c6d": {
       "id": "3a2605275c6d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2092,7 +2180,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "3bc2d1595eba": {
@@ -2130,7 +2218,7 @@
       "id": "3d155d8d383f",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -2155,14 +2243,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/validate-agent-guide.py",
         "confidence": 0.75,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "3ecb7889ee35": {
       "id": "3ecb7889ee35",
       "state": "new",
       "first_seen": "2026-12-23T09:24:29Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-23T09:24:29Z",
@@ -2187,14 +2275,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/review-workbench/target.sh",
         "confidence": 0.8,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "3f76418849b7": {
       "id": "3f76418849b7",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -2206,7 +2294,7 @@
         "repo": "stablyai/orca",
         "kind": "ci",
         "file": ".github/workflows/node-server-tests.yml",
-        "line": 470,
+        "line": 477,
         "ref": "config/scripts/build-windows-security-addon.mjs",
         "path": "config/scripts/build-windows-security-addon.mjs",
         "context": "job persistence",
@@ -2219,14 +2307,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/native-build/windows/build-windows-security-addon.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "3ff1d8689c6f": {
       "id": "3ff1d8689c6f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2250,14 +2338,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/github/resolve-openclaw-ref.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "4137ab9fc93c": {
       "id": "4137ab9fc93c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2281,7 +2369,7 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/node/debugRecorder.ts",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "42306846d1ae": {
@@ -2319,7 +2407,7 @@
       "id": "440225205696",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2344,14 +2432,14 @@
         "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
         "live_alternative": "tensorflow/lite/g3doc/android/delegates/nnapi.md",
         "confidence": 0.75,
-        "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
+        "head_sha": "24a24972b0decb0b7517b712b57c63ac408e0b27"
       }
     },
     "4417eaee9370": {
       "id": "4417eaee9370",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -2363,7 +2451,7 @@
         "repo": "stablyai/orca",
         "kind": "ci",
         "file": ".github/workflows/node-server-tests.yml",
-        "line": 500,
+        "line": 507,
         "ref": "config/scripts/build-orcad-template.mjs",
         "path": "config/scripts/build-orcad-template.mjs",
         "context": "job persistence",
@@ -2376,14 +2464,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/template/build-orcad-template.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "44b5e4b0b3db": {
       "id": "44b5e4b0b3db",
       "state": "new",
       "first_seen": "2026-12-18T09:25:57Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-18T09:25:57Z",
@@ -2415,7 +2503,7 @@
       "id": "4532a91044cb",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2438,14 +2526,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "45a289935658": {
       "id": "45a289935658",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -2470,14 +2558,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "46155348328c": {
       "id": "46155348328c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2500,14 +2588,44 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
+      }
+    },
+    "4709c2856ab4": {
+      "id": "4709c2856ab4",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-serialize/package.json",
+        "line": 6,
+        "ref": "lib/addon-serialize.js",
+        "path": "src/packages/xterm/addons/addon-serialize/lib/addon-serialize.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-serialize/package.json \"main\" points to lib/addon-serialize.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "47271020f601": {
       "id": "47271020f601",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -2537,7 +2655,7 @@
       "id": "474a7c553095",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2561,14 +2679,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/relay-build-limit-warnings.mts",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "47ae5137c8f9": {
       "id": "47ae5137c8f9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2592,14 +2710,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "482aacfa76a9": {
       "id": "482aacfa76a9",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -2630,7 +2748,7 @@
       "id": "49083294269b",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -2668,7 +2786,7 @@
       "id": "4a46bd8d5f22",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -2693,14 +2811,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/evaluate-relevance.py",
         "confidence": 0.75,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "4b87b40d6dbb": {
       "id": "4b87b40d6dbb",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -2730,7 +2848,7 @@
       "id": "4cbd39a447e9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2762,7 +2880,7 @@
       "id": "4d5d6f2ec124",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2786,14 +2904,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-additional-checks.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "4df73733a55c": {
       "id": "4df73733a55c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2816,14 +2934,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "4e29b36682c0": {
       "id": "4e29b36682c0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2846,14 +2964,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "501827a1c0ab": {
       "id": "501827a1c0ab",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2865,26 +2983,26 @@
         "repo": "NousResearch/hermes-agent",
         "kind": "doc",
         "file": "apps/desktop/BUILDING.md",
-        "line": 484,
+        "line": 487,
         "ref": "../../docs/stable-releases.md",
         "path": "docs/stable-releases.md",
         "context": "[Stable release admission](../../docs/stable-releases.md) requires the full",
         "evidence": [
-          "apps/desktop/BUILDING.md:484 links to ../../docs/stable-releases.md",
+          "apps/desktop/BUILDING.md:487 links to ../../docs/stable-releases.md",
           "same file name exists at apps/docs/content/en/developer-guide/stable-releases.md"
         ],
         "recovery_sha": null,
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/stable-releases.md",
         "confidence": 0.55,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "51b1e86cab3f": {
       "id": "51b1e86cab3f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2907,7 +3025,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "527d029b845a": {
@@ -2945,7 +3063,7 @@
       "id": "539b3b8c73da",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -2970,14 +3088,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-build-manifest.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "563f2a70bbc9": {
       "id": "563f2a70bbc9",
       "state": "new",
       "first_seen": "2026-11-20T09:23:59Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-20T09:23:59Z",
@@ -3001,14 +3119,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/release-ci-summary.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "57ec68b2fa8e": {
       "id": "57ec68b2fa8e",
       "state": "new",
       "first_seen": "2026-12-16T09:23:48Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-16T09:23:48Z",
@@ -3033,14 +3151,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-install-ui-media.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "599a9e9cd997": {
       "id": "599a9e9cd997",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3101,7 +3219,7 @@
       "id": "5df156d18bee",
       "state": "new",
       "first_seen": "2026-12-16T09:23:48Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-16T09:23:48Z",
@@ -3126,7 +3244,39 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-check-shard.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
+      }
+    },
+    "5e40bab1b568": {
+      "id": "5e40bab1b568",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "deepseek-ai/deepseek-harness",
+        "kind": "ci",
+        "file": ".github/workflows/pr-check-after-approve.yml",
+        "line": 44,
+        "ref": ".dsh-policy/.github/review-ownership/resolve-review-target.mjs",
+        "path": ".dsh-policy/.github/review-ownership/resolve-review-target.mjs",
+        "context": "job approve",
+        "evidence": [
+          ".github/workflows/pr-check-after-approve.yml job 'approve' runs '.dsh-policy/.github/review-ownership/resolve-review-target.mjs' (working-directory: .)",
+          "same file name exists at .github/review-ownership/resolve-review-target.mjs",
+          "no commit on the default branch ever touched this path"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": ".github/review-ownership/resolve-review-target.mjs",
+        "confidence": 0.8,
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "5e92cfbe24bf": {
@@ -3164,7 +3314,7 @@
       "id": "5f83ddec1afc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3188,14 +3338,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/expectedEditCaptureController.ts",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "614f467624ed": {
       "id": "614f467624ed",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -3232,7 +3382,7 @@
       "id": "61628d97e2f5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3256,14 +3406,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/verify-authorized-beta-focused-candidate.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "617748afa8bc": {
       "id": "617748afa8bc",
       "state": "new",
       "first_seen": "2026-11-22T09:23:55Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-22T09:23:55Z",
@@ -3287,14 +3437,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "629a16c7fa3e": {
       "id": "629a16c7fa3e",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3325,7 +3475,7 @@
       "id": "6568d96f5f86",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3349,14 +3499,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "656b85d0bb75": {
       "id": "656b85d0bb75",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3379,7 +3529,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "665a53a2ecbb": {
@@ -3417,7 +3567,7 @@
       "id": "66bd517b7f5d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3441,7 +3591,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "674451f24a42": {
@@ -3511,7 +3661,7 @@
       "id": "67945624619e",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3602,7 +3752,7 @@
       "id": "68eaed5e1911",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3633,7 +3783,7 @@
       "id": "692a4b63aede",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -3658,7 +3808,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/smoke-stacks.sh",
         "confidence": 0.75,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "6935c268d390": {
@@ -3697,7 +3847,7 @@
       "id": "696d2d4d49fc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3721,7 +3871,7 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/test/pipeline/test/fixtures/config.json",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "6baeede85508": {
@@ -3759,7 +3909,7 @@
       "id": "6bcd3631e138",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -3790,7 +3940,7 @@
       "id": "6c07753810d0",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -3814,7 +3964,7 @@
         "deleted_in": "43a0f254074dc5f18c00817ca969514de4202533",
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
+        "head_sha": "24a24972b0decb0b7517b712b57c63ac408e0b27"
       }
     },
     "6c0952cc2121": {
@@ -3851,7 +4001,7 @@
       "id": "6c675504001d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -3874,7 +4024,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "6ca082e761b3": {
@@ -3975,7 +4125,7 @@
       "id": "6df68a45abc3",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4006,7 +4156,7 @@
       "id": "6dfd61fb6f9b",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4031,14 +4181,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/detect-private-keys.mts",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "6e5660610361": {
       "id": "6e5660610361",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -4050,7 +4200,7 @@
         "repo": "stablyai/orca",
         "kind": "ci",
         "file": ".github/workflows/node-server-tests.yml",
-        "line": 741,
+        "line": 748,
         "ref": "config/scripts/build-orcad-prebuilds.mjs",
         "path": "config/scripts/build-orcad-prebuilds.mjs",
         "context": "job linux_glibc_floor",
@@ -4063,14 +4213,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/prebuilds/build-orcad-prebuilds.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "6e889f41b8c3": {
       "id": "6e889f41b8c3",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4094,14 +4244,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "6f31b545e856": {
       "id": "6f31b545e856",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4125,14 +4275,14 @@
         "deleted_in": "c70aee247e831d21895f5ea3dda7497c50af0721",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "6f6aee5e7fa2": {
       "id": "6f6aee5e7fa2",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -4156,7 +4306,7 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/reference/package-management.md",
         "confidence": 0.55,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "6feca5ed61f2": {
@@ -4193,7 +4343,7 @@
       "id": "702578aa33df",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4218,14 +4368,14 @@
         "deleted_in": null,
         "live_alternative": ".ci/update_windows/update.py",
         "confidence": 0.8,
-        "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
+        "head_sha": "42fcf290e59d10fc02f0ffeda9a2be8232402b88"
       }
     },
     "71173d7dfd63": {
       "id": "71173d7dfd63",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4288,7 +4438,7 @@
       "id": "733f7f23f771",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -4318,14 +4468,14 @@
         "deleted_in": null,
         "live_alternative": "LICENSE.txt",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "73abac0e488d": {
       "id": "73abac0e488d",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -4350,14 +4500,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/versioning/adhoc-build-version.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "73db37d5896b": {
       "id": "73db37d5896b",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4381,14 +4531,14 @@
         "deleted_in": null,
         "live_alternative": "docs/contributing/Chat.md",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "7404d4bfcc5d": {
       "id": "7404d4bfcc5d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4411,7 +4561,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "74a8ca6ef62c": {
@@ -4449,7 +4599,7 @@
       "id": "75ac70b9c751",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -4474,7 +4624,7 @@
         "deleted_in": null,
         "live_alternative": "cli/scripts/run-python.mjs",
         "confidence": 0.75,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "7609c49073d4": {
@@ -4512,7 +4662,7 @@
       "id": "7666d572e4c6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4536,7 +4686,7 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/test/simulation/inlineEdit/inlineEditTester.ts",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "76c8e563c87b": {
@@ -4574,7 +4724,7 @@
       "id": "770b8e5bcf17",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -4599,14 +4749,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "77506738c9a7": {
       "id": "77506738c9a7",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4638,7 +4788,7 @@
       "id": "77a5edd0c1e9",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -4650,7 +4800,7 @@
         "repo": "deepseek-ai/deepseek-harness",
         "kind": "ci",
         "file": ".github/workflows/weighted-approval-machine.yml",
-        "line": 116,
+        "line": 120,
         "ref": ".dsh-policy/.github/review-ownership/resolve-review-target.mjs",
         "path": ".dsh-policy/.github/review-ownership/resolve-review-target.mjs",
         "context": "job review_coverage",
@@ -4663,14 +4813,14 @@
         "deleted_in": null,
         "live_alternative": ".github/review-ownership/resolve-review-target.mjs",
         "confidence": 0.8,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "77d8c9aa15f6": {
       "id": "77d8c9aa15f6",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -4695,14 +4845,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "77fc1b09b100": {
       "id": "77fc1b09b100",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4726,14 +4876,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/inlineEditDebugComponent.ts",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "783fb46ed863": {
       "id": "783fb46ed863",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -4794,7 +4944,7 @@
       "id": "79a0efe50069",
       "state": "new",
       "first_seen": "2026-11-16T09:37:28Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-16T09:37:28Z",
@@ -4818,14 +4968,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "79d21e73c390": {
       "id": "79d21e73c390",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4849,14 +4999,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "7a1beafc6284": {
       "id": "7a1beafc6284",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4880,7 +5030,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "7a425cd12eaf": {
@@ -4919,7 +5069,7 @@
       "id": "7ae21577940d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4943,14 +5093,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-static-step.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "7b0be18396da": {
       "id": "7b0be18396da",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -4975,14 +5125,14 @@
         "deleted_in": null,
         "live_alternative": "packages/plugins/figma/skills/figma-generate-library/references/token-creation.md",
         "confidence": 0.55,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "7b8891ff6cb8": {
       "id": "7b8891ff6cb8",
       "state": "verified",
       "first_seen": "2026-10-24T14:52:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:52:05Z",
@@ -5020,7 +5170,7 @@
       "id": "7be80a4304c3",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5052,7 +5202,7 @@
       "id": "7c12f7b3f3a0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5076,14 +5226,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "7c474dcfad9c": {
       "id": "7c474dcfad9c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5107,14 +5257,14 @@
         "deleted_in": null,
         "live_alternative": "docs/platforms/android/Android-Platform-Views.md",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "7d91cdca0dbd": {
       "id": "7d91cdca0dbd",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -5139,7 +5289,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/smoke-domains.sh",
         "confidence": 0.75,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "7ec14f80cd43": {
@@ -5178,7 +5328,7 @@
       "id": "7fd9e9698a61",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -5208,7 +5358,7 @@
       "id": "80613f19ece7",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5232,14 +5382,14 @@
         "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
+        "head_sha": "6c17473eff776ce0f6cfbe4ea40b3fc61be973ec"
       }
     },
     "810764dfa0e0": {
       "id": "810764dfa0e0",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -5269,7 +5419,7 @@
       "id": "817b4edc5ec6",
       "state": "new",
       "first_seen": "2026-12-06T09:46:54Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-06T09:46:54Z",
@@ -5292,7 +5442,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "81d400b9c9be": {
@@ -5330,7 +5480,7 @@
       "id": "8284af8da589",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5355,7 +5505,7 @@
         "deleted_in": null,
         "live_alternative": ".github/actions/git-owner/owner.py",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "831d7ab39bbb": {
@@ -5454,7 +5604,7 @@
       "id": "84d898cccf55",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5477,7 +5627,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "84e84a007297": {
@@ -5521,7 +5671,7 @@
       "id": "8593ffdadd83",
       "state": "new",
       "first_seen": "2026-12-09T09:31:22Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-09T09:31:22Z",
@@ -5545,7 +5695,7 @@
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/reference/package-management.md",
         "confidence": 0.55,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "861372d9db0e": {
@@ -5584,7 +5734,7 @@
       "id": "877b0c7f7710",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -5614,7 +5764,7 @@
       "id": "883ece07f9fe",
       "state": "new",
       "first_seen": "2026-11-25T09:25:54Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-25T09:25:54Z",
@@ -5638,14 +5788,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "88af0ff147b5": {
       "id": "88af0ff147b5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5669,14 +5819,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "88afc2639e8a": {
       "id": "88afc2639e8a",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -5700,14 +5850,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "8960b439605e": {
       "id": "8960b439605e",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5731,14 +5881,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "8a4558624cdc": {
       "id": "8a4558624cdc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5800,7 +5950,7 @@
       "id": "8b6fb63dff6f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5824,7 +5974,7 @@
         "deleted_in": null,
         "live_alternative": "docs/contributing/Setting-up-the-Framework-development-environment.md",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "8d898d28d160": {
@@ -5863,7 +6013,7 @@
       "id": "8e476b308c36",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5888,14 +6038,14 @@
         "deleted_in": null,
         "live_alternative": "main.py",
         "confidence": 0.8,
-        "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
+        "head_sha": "42fcf290e59d10fc02f0ffeda9a2be8232402b88"
       }
     },
     "8e56c194859a": {
       "id": "8e56c194859a",
       "state": "new",
       "first_seen": "2026-12-21T09:29:11Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-21T09:29:11Z",
@@ -5920,14 +6070,14 @@
         "deleted_in": null,
         "live_alternative": "connectors/agent-plugin/scripts/dify_server.py",
         "confidence": 0.8,
-        "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
+        "head_sha": "6c17473eff776ce0f6cfbe4ea40b3fc61be973ec"
       }
     },
     "8eb7953e6d57": {
       "id": "8eb7953e6d57",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5951,14 +6101,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/release-upgrade-baseline.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "8f6dee6e2668": {
       "id": "8f6dee6e2668",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -5982,14 +6132,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/nesFeedbackSubmitter.ts",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "904d805beea6": {
       "id": "904d805beea6",
       "state": "new",
       "first_seen": "2026-12-16T09:23:48Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-16T09:23:48Z",
@@ -6013,14 +6163,14 @@
         "deleted_in": null,
         "live_alternative": ".github/actions/setup-android-toolchain/install-packages.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "90edfbeeff56": {
       "id": "90edfbeeff56",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6044,14 +6194,45 @@
         "deleted_in": null,
         "live_alternative": "scripts/full-release-candidate-contract.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
+      }
+    },
+    "913479bb494c": {
+      "id": "913479bb494c",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "deepseek-ai/deepseek-harness",
+        "kind": "ci",
+        "file": ".github/workflows/desktop-package-smoke.yml",
+        "line": 44,
+        "ref": ".smoke-runner/test.mjs",
+        "path": ".smoke-runner/test.mjs",
+        "context": "job smoke",
+        "evidence": [
+          ".github/workflows/desktop-package-smoke.yml job 'smoke' runs '.smoke-runner/test.mjs' (working-directory: .)",
+          "no commit on the default branch ever touched this path"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.7,
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "9135964518f0": {
       "id": "9135964518f0",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -6076,14 +6257,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/releases/pick_tags.py",
         "confidence": 0.8,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "914b5924e927": {
       "id": "914b5924e927",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -6107,14 +6288,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "91704d94a14a": {
       "id": "91704d94a14a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6146,7 +6327,7 @@
       "id": "91726d3b461d",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -6170,14 +6351,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs",
         "confidence": 0.7,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "91921b1a44c4": {
       "id": "91921b1a44c4",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -6201,14 +6382,14 @@
         "deleted_in": "50b0cf2bd8e0dee902d9ca4e0cb45c9e0e743bd8",
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
+        "head_sha": "24a24972b0decb0b7517b712b57c63ac408e0b27"
       }
     },
     "9209703e1380": {
       "id": "9209703e1380",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6232,14 +6413,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/src/extension/inlineEdits/common/observableWorkspaceRecordingReplayer.ts",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "93392fdc9987": {
       "id": "93392fdc9987",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -6251,7 +6432,7 @@
         "repo": "stablyai/orca",
         "kind": "ci",
         "file": ".github/workflows/node-server-tests.yml",
-        "line": 362,
+        "line": 369,
         "ref": "./config/scripts/windows-process-tree-creation-time.cjs",
         "path": "config/scripts/windows-process-tree-creation-time.cjs",
         "context": "job persistence",
@@ -6264,14 +6445,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/native-build/windows/windows-process-tree-creation-time.cjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "93ceb431d74a": {
       "id": "93ceb431d74a",
       "state": "new",
       "first_seen": "2026-11-07T09:24:41Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-07T09:24:41Z",
@@ -6296,14 +6477,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/process-memory.mts",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "956c407ca5b5": {
       "id": "956c407ca5b5",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6363,7 +6544,7 @@
       "id": "993a3c0217f4",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6388,7 +6569,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-collect-checks.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "99fad79d3295": {
@@ -6427,7 +6608,7 @@
       "id": "9a678441c447",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -6451,14 +6632,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "9ba5f4bffc13": {
       "id": "9ba5f4bffc13",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6520,7 +6701,7 @@
       "id": "9c8f1d93e894",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6544,7 +6725,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "9dc42ae64460": {
@@ -6582,7 +6763,7 @@
       "id": "9dcfcc9123af",
       "state": "new",
       "first_seen": "2026-12-22T09:24:51Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-22T09:24:51Z",
@@ -6606,7 +6787,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "9ddfec8c52a2": {
@@ -6650,7 +6831,7 @@
       "id": "9e14b7d3a466",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6674,7 +6855,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/swift-toolchain.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "a1c840f38dcc": {
@@ -6774,7 +6955,7 @@
       "id": "a41f3404b73f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6797,14 +6978,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "a43632de02db": {
       "id": "a43632de02db",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6828,14 +7009,14 @@
         "deleted_in": "9ff3a29a72c0885366017b5379608554592b7e97",
         "live_alternative": null,
         "confidence": 0.8,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "a4992b93221b": {
       "id": "a4992b93221b",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -6865,7 +7046,7 @@
       "id": "a56c0a125855",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6889,14 +7070,14 @@
         "deleted_in": "a4524c215f299989e6488b8b3dc2c9c1b199489e",
         "live_alternative": null,
         "confidence": 0.9,
-        "head_sha": "3ed0d2c2f65e96787cd5d43323fe43b6a3b34648"
+        "head_sha": "6c17473eff776ce0f6cfbe4ea40b3fc61be973ec"
       }
     },
     "a5b2a2a32f13": {
       "id": "a5b2a2a32f13",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6919,14 +7100,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "a5c41d866c3e": {
       "id": "a5c41d866c3e",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -6950,14 +7131,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "a65222c8c58c": {
       "id": "a65222c8c58c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -6981,14 +7162,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "a664c971987c": {
       "id": "a664c971987c",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7015,11 +7196,41 @@
         "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
       }
     },
+    "a6ed48cc2fbf": {
+      "id": "a6ed48cc2fbf",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-webgl/package.json",
+        "line": 7,
+        "ref": "lib/addon-webgl.mjs",
+        "path": "src/packages/xterm/addons/addon-webgl/lib/addon-webgl.mjs",
+        "context": "package.json module",
+        "evidence": [
+          "src/packages/xterm/addons/addon-webgl/package.json \"module\" points to lib/addon-webgl.mjs"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "a7938804cdca": {
       "id": "a7938804cdca",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7043,7 +7254,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/ci-ios-smoke-plan.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "a7b1d71bef7e": {
@@ -7081,7 +7292,7 @@
       "id": "a83cf6e3365b",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7111,7 +7322,7 @@
       "id": "a8e29660635d",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -7136,14 +7347,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "a8ee8a3fa2bf": {
       "id": "a8ee8a3fa2bf",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7166,14 +7377,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "a8f531c1b2aa": {
       "id": "a8f531c1b2aa",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7203,7 +7414,7 @@
       "id": "aa10ae9c0bea",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7227,7 +7438,7 @@
         "deleted_in": "e59ad6ebda1d92de58cb55e230f9e1aa130c059b",
         "live_alternative": null,
         "confidence": 0.8,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "aacf3fd8b812": {
@@ -7265,7 +7476,7 @@
       "id": "ac65ce518d10",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7291,11 +7502,41 @@
         "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
       }
     },
+    "ad65dbf50d19": {
+      "id": "ad65dbf50d19",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-webgl/package.json",
+        "line": 6,
+        "ref": "lib/addon-webgl.js",
+        "path": "src/packages/xterm/addons/addon-webgl/lib/addon-webgl.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-webgl/package.json \"main\" points to lib/addon-webgl.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "aecc677a3252": {
       "id": "aecc677a3252",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -7320,7 +7561,7 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "af3460eec178": {
@@ -7359,7 +7600,7 @@
       "id": "af67ad12df4e",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -7383,7 +7624,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "b11ac59159af": {
@@ -7422,7 +7663,7 @@
       "id": "b1b4438a6f27",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7445,14 +7686,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "b1bccc38cda0": {
       "id": "b1bccc38cda0",
       "state": "new",
       "first_seen": "2026-11-04T09:25:34Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-04T09:25:34Z",
@@ -7477,7 +7718,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-adaptive-priors.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "b2fa3fd6a6f3": {
@@ -7515,7 +7756,7 @@
       "id": "b3434f3d74b7",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7546,7 +7787,7 @@
       "id": "b3b900a30984",
       "state": "new",
       "first_seen": "2026-12-23T09:24:29Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-23T09:24:29Z",
@@ -7571,7 +7812,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/review-workbench/src/ci.ts",
         "confidence": 0.8,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "b4251c036bb9": {
@@ -7609,7 +7850,7 @@
       "id": "b4f636dcfebc",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -7633,7 +7874,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "b65a60acd4fe": {
@@ -7702,7 +7943,7 @@
       "id": "b7424e391fea",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7733,7 +7974,7 @@
       "id": "b76d06e889d2",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7745,26 +7986,26 @@
         "repo": "NousResearch/hermes-agent",
         "kind": "doc",
         "file": "apps/desktop/BUILDING.md",
-        "line": 239,
+        "line": 240,
         "ref": "../../docs/shared-bundle-builds.md",
         "path": "docs/shared-bundle-builds.md",
         "context": "See [shared bundle builds](../../docs/shared-bundle-builds.md) for Termux reuse.",
         "evidence": [
-          "apps/desktop/BUILDING.md:239 links to ../../docs/shared-bundle-builds.md",
+          "apps/desktop/BUILDING.md:240 links to ../../docs/shared-bundle-builds.md",
           "same file name exists at apps/docs/content/en/developer-guide/shared-bundle-builds.md"
         ],
         "recovery_sha": null,
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
         "confidence": 0.55,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "b8f4812f86e0": {
       "id": "b8f4812f86e0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7788,14 +8029,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ios-screenshot-evidence.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "b9ff16419b4d": {
       "id": "b9ff16419b4d",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7889,7 +8130,7 @@
       "id": "baf374dcc8e1",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -7913,14 +8154,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "bb67e62f6447": {
       "id": "bb67e62f6447",
       "state": "new",
       "first_seen": "2026-12-01T09:31:40Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-01T09:31:40Z",
@@ -7952,7 +8193,7 @@
       "id": "bbf23d682f91",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -7982,7 +8223,7 @@
       "id": "bbf3b773af09",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8006,14 +8247,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "bc16696ebe42": {
       "id": "bc16696ebe42",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8038,14 +8279,14 @@
         "deleted_in": null,
         "live_alternative": "main.py",
         "confidence": 0.8,
-        "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
+        "head_sha": "42fcf290e59d10fc02f0ffeda9a2be8232402b88"
       }
     },
     "bc59f5caefb8": {
       "id": "bc59f5caefb8",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -8108,7 +8349,7 @@
       "id": "bc7f6e22ff23",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8131,14 +8372,44 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
+      }
+    },
+    "bcd87fc8f487": {
+      "id": "bcd87fc8f487",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-serialize/package.json",
+        "line": 7,
+        "ref": "lib/addon-serialize.mjs",
+        "path": "src/packages/xterm/addons/addon-serialize/lib/addon-serialize.mjs",
+        "context": "package.json module",
+        "evidence": [
+          "src/packages/xterm/addons/addon-serialize/package.json \"module\" points to lib/addon-serialize.mjs"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "bd09500e4eb6": {
       "id": "bd09500e4eb6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8161,7 +8432,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "bdca48cc49d4": {
@@ -8198,7 +8469,7 @@
       "id": "be6cc559820d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8221,7 +8492,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "bf3ea46a0e60": {
@@ -8252,6 +8523,36 @@
         "live_alternative": null,
         "confidence": 0.6,
         "head_sha": "39163dd30f703a79079e2d2446545cff3c453738"
+      }
+    },
+    "bf4d300be037": {
+      "id": "bf4d300be037",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/headless/package.json",
+        "line": 7,
+        "ref": "lib-headless/xterm-headless.js",
+        "path": "src/packages/xterm/headless/lib-headless/xterm-headless.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/headless/package.json \"main\" points to lib-headless/xterm-headless.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "bf9f63ed13c6": {
@@ -8285,11 +8586,41 @@
         "head_sha": "ef7f41cea9dba465d6cdcc2c81ae8b6e3d5b77d8"
       }
     },
+    "bfb892d44c94": {
+      "id": "bfb892d44c94",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-search/package.json",
+        "line": 7,
+        "ref": "lib/addon-search.mjs",
+        "path": "src/packages/xterm/addons/addon-search/lib/addon-search.mjs",
+        "context": "package.json module",
+        "evidence": [
+          "src/packages/xterm/addons/addon-search/package.json \"module\" points to lib/addon-search.mjs"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "bfed27b66459": {
       "id": "bfed27b66459",
       "state": "new",
       "first_seen": "2026-11-17T09:24:26Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-17T09:24:26Z",
@@ -8314,7 +8645,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-resolve-runner-profile.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "c06cbda45964": {
@@ -8352,7 +8683,7 @@
       "id": "c181adeb5487",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -8377,14 +8708,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/versioning/hourly-build-version.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "c1f338614097": {
       "id": "c1f338614097",
       "state": "new",
       "first_seen": "2026-12-18T09:25:57Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-18T09:25:57Z",
@@ -8415,7 +8746,7 @@
       "id": "c21c8fc3ed79",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -8441,11 +8772,41 @@
         "head_sha": "f49b28caecaa62d8ada68f639d06aad8b2aea7b6"
       }
     },
+    "c223ce49e336": {
+      "id": "c223ce49e336",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-image/package.json",
+        "line": 6,
+        "ref": "lib/addon-image.js",
+        "path": "src/packages/xterm/addons/addon-image/lib/addon-image.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-image/package.json \"main\" points to lib/addon-image.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "c37127ae3680": {
       "id": "c37127ae3680",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8469,7 +8830,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/full-release-publication-contract.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "c3ae2b57c448": {
@@ -8534,6 +8895,36 @@
         "head_sha": "39163dd30f703a79079e2d2446545cff3c453738"
       }
     },
+    "c499a0c92e66": {
+      "id": "c499a0c92e66",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-search/package.json",
+        "line": 6,
+        "ref": "lib/addon-search.js",
+        "path": "src/packages/xterm/addons/addon-search/lib/addon-search.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-search/package.json \"main\" points to lib/addon-search.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "c4be09cb1f27": {
       "id": "c4be09cb1f27",
       "state": "new",
@@ -8566,11 +8957,41 @@
         "head_sha": "abf50589ed0ff60900ead3a83cfda9ff009cd6ef"
       }
     },
+    "c53b8fc69e45": {
+      "id": "c53b8fc69e45",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-ligatures/package.json",
+        "line": 6,
+        "ref": "lib/addon-ligatures.js",
+        "path": "src/packages/xterm/addons/addon-ligatures/lib/addon-ligatures.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-ligatures/package.json \"main\" points to lib/addon-ligatures.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "c58ab62b6667": {
       "id": "c58ab62b6667",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -8593,14 +9014,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "c5f37b4dc554": {
       "id": "c5f37b4dc554",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8624,7 +9045,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "06cd6372c4a502112bb95f6bad34e3853d2e1c6d"
+        "head_sha": "869534c3789dd5eae489ba00ddeef7612e8f0443"
       }
     },
     "c61637aefd04": {
@@ -8669,7 +9090,7 @@
       "id": "c62d99e28c5c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8700,7 +9121,7 @@
       "id": "c64433019523",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8724,7 +9145,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/swift-build-cache-metadata.py",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "c6b08d8d02cb": {
@@ -8799,7 +9220,7 @@
       "id": "c8f1e8912570",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8823,14 +9244,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "ca758b10d2d5": {
       "id": "ca758b10d2d5",
       "state": "new",
       "first_seen": "2026-12-12T09:30:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-12T09:30:04Z",
@@ -8854,14 +9275,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "cb4e79465e08": {
       "id": "cb4e79465e08",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8885,14 +9306,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-xcodebuild.py",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "cbe78fefa01d": {
       "id": "cbe78fefa01d",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -8917,14 +9338,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/validate-csv.py",
         "confidence": 0.75,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "cc1cb7595d1c": {
       "id": "cc1cb7595d1c",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -8955,7 +9376,7 @@
       "id": "cccefb986e5e",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -8978,7 +9399,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "d0653397e638": {
@@ -9009,6 +9430,36 @@
         "live_alternative": null,
         "confidence": 0.6,
         "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+      }
+    },
+    "d133e4cf1874": {
+      "id": "d133e4cf1874",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-unicode11/package.json",
+        "line": 7,
+        "ref": "lib/addon-unicode11.mjs",
+        "path": "src/packages/xterm/addons/addon-unicode11/lib/addon-unicode11.mjs",
+        "context": "package.json module",
+        "evidence": [
+          "src/packages/xterm/addons/addon-unicode11/package.json \"module\" points to lib/addon-unicode11.mjs"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "d170c05be9fe": {
@@ -9046,7 +9497,7 @@
       "id": "d4231c34632d",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -9076,7 +9527,7 @@
       "id": "d4d9f9c7e880",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9108,7 +9559,7 @@
       "id": "d5b2c2c0bf5b",
       "state": "new",
       "first_seen": "2026-10-24T15:02:25Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T15:02:25Z",
@@ -9132,14 +9583,14 @@
         "deleted_in": "6c2bf6576321ad53ff1eb6d66b6efae2c93ef4e0",
         "live_alternative": null,
         "confidence": 0.55,
-        "head_sha": "53349842a6920f480b32c47d33a8e2a0e3a2fd93"
+        "head_sha": "24a24972b0decb0b7517b712b57c63ac408e0b27"
       }
     },
     "d61ad506f7ac": {
       "id": "d61ad506f7ac",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -9163,14 +9614,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "d637b50b5146": {
       "id": "d637b50b5146",
       "state": "new",
       "first_seen": "2026-10-27T09:34:46Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-27T09:34:46Z",
@@ -9194,14 +9645,14 @@
         "deleted_in": null,
         "live_alternative": ".github/nix-hashes/publish.sh",
         "confidence": 0.7,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "d6a6343b0150": {
       "id": "d6a6343b0150",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9225,7 +9676,7 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.65,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "d7bb6132844f": {
@@ -9294,7 +9745,7 @@
       "id": "d8eb4d91cab3",
       "state": "new",
       "first_seen": "2026-11-22T09:23:55Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-22T09:23:55Z",
@@ -9319,14 +9770,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci/check_macos_notary_auth.py",
         "confidence": 0.8,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "d9ac29f55108": {
       "id": "d9ac29f55108",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9351,14 +9802,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/release-context.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "d9be4158242d": {
       "id": "d9be4158242d",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9382,14 +9833,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/release-tooling-identity.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "dab4d2e94fce": {
       "id": "dab4d2e94fce",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9421,7 +9872,7 @@
       "id": "db5b5af839ca",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9453,7 +9904,7 @@
       "id": "dc717c7f7d29",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9478,7 +9929,7 @@
         "deleted_in": null,
         "live_alternative": ".ci/update_windows/update.py",
         "confidence": 0.8,
-        "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
+        "head_sha": "42fcf290e59d10fc02f0ffeda9a2be8232402b88"
       }
     },
     "dc9cb8b17e42": {
@@ -9547,7 +9998,7 @@
       "id": "dd554b4c2980",
       "state": "new",
       "first_seen": "2026-11-25T09:25:54Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-25T09:25:54Z",
@@ -9571,14 +10022,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "df7fbd6746dd": {
       "id": "df7fbd6746dd",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9603,7 +10054,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/macos-native-runtime-artifact.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "dff877f63c19": {
@@ -9672,7 +10123,7 @@
       "id": "e1e7b3f21715",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -9740,7 +10191,7 @@
       "id": "e305ad26f7a0",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9764,14 +10215,14 @@
         "deleted_in": null,
         "live_alternative": "engine/src/flutter/impeller/renderer/renderer_unittests.cc",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "e325c8679b18": {
       "id": "e325c8679b18",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9794,14 +10245,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "e3533300fe1b": {
       "id": "e3533300fe1b",
       "state": "new",
       "first_seen": "2026-11-01T09:23:14Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-01T09:23:14Z",
@@ -9826,14 +10277,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/generate-catalog-summary.py",
         "confidence": 0.75,
-        "head_sha": "7ecc21c1736bb0ed0fe677e78b6c9d4e551770df"
+        "head_sha": "05005b894a4aea3a95158811623df70d3e7ce00d"
       }
     },
     "e3cf2e053971": {
       "id": "e3cf2e053971",
       "state": "new",
       "first_seen": "2026-11-18T09:27:04Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-18T09:27:04Z",
@@ -9857,14 +10308,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "e47e9dda26b1": {
       "id": "e47e9dda26b1",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9896,7 +10347,7 @@
       "id": "e4f2f668341a",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9920,14 +10371,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/validate-authorized-beta-focused-evidence.mts",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "e5c3b06ea455": {
       "id": "e5c3b06ea455",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -9951,7 +10402,7 @@
         "deleted_in": null,
         "live_alternative": ".github/pull_request_template.md",
         "confidence": 0.55,
-        "head_sha": "06cd6372c4a502112bb95f6bad34e3853d2e1c6d"
+        "head_sha": "869534c3789dd5eae489ba00ddeef7612e8f0443"
       }
     },
     "e7113cc340dd": {
@@ -9989,7 +10440,7 @@
       "id": "e78837998a22",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10019,7 +10470,7 @@
       "id": "e80daab799f3",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -10043,14 +10494,14 @@
         "deleted_in": null,
         "live_alternative": "config/scripts/electron-installation/platform-layout/install-electron-package-binary.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "e8397c11b686": {
       "id": "e8397c11b686",
       "state": "new",
       "first_seen": "2026-10-30T09:27:03Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-30T09:27:03Z",
@@ -10074,7 +10525,7 @@
         "deleted_in": null,
         "live_alternative": "src/vs/platform/agentHost/node/claude/claudeAgent.ts",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "e8f6fa47ca25": {
@@ -10171,11 +10622,41 @@
         "head_sha": "ef7f41cea9dba465d6cdcc2c81ae8b6e3d5b77d8"
       }
     },
+    "ea5c7243f0e3": {
+      "id": "ea5c7243f0e3",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-unicode11/package.json",
+        "line": 6,
+        "ref": "lib/addon-unicode11.js",
+        "path": "src/packages/xterm/addons/addon-unicode11/lib/addon-unicode11.js",
+        "context": "package.json main",
+        "evidence": [
+          "src/packages/xterm/addons/addon-unicode11/package.json \"main\" points to lib/addon-unicode11.js"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
+      }
+    },
     "eb0d4e94b8cc": {
       "id": "eb0d4e94b8cc",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10199,7 +10680,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/lib/upgrade-survivor-policy.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "ec71a3f98111": {
@@ -10269,7 +10750,7 @@
       "id": "ece4c3599c7a",
       "state": "new",
       "first_seen": "2026-12-14T09:34:03Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-14T09:34:03Z",
@@ -10293,14 +10774,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.7,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "ed29647af0ba": {
       "id": "ed29647af0ba",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10330,7 +10811,7 @@
       "id": "eda64366b526",
       "state": "new",
       "first_seen": "2026-11-10T09:25:16Z",
-      "last_seen": "2026-11-24T09:25:42Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-10T09:25:16Z",
@@ -10354,14 +10835,14 @@
         "deleted_in": null,
         "live_alternative": "src/vs/platform/agentHost/node/copilot/copilotAgent.ts",
         "confidence": 0.55,
-        "head_sha": "5bf7053082ad104ad89c4a9bf2dbbd46a2b330f3"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "ee09841af308": {
       "id": "ee09841af308",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10385,14 +10866,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/docker-release-artifacts.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "ee38dbea718f": {
       "id": "ee38dbea718f",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10423,7 +10904,7 @@
       "id": "efa249524b45",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10447,14 +10928,14 @@
         "deleted_in": null,
         "live_alternative": "packages/flutter_tools/test/general.shard/android/gradle_utils_test.dart",
         "confidence": 0.55,
-        "head_sha": "bc1f407ef45d906508e3ac6ea83612030799b0db"
+        "head_sha": "df2f99c347cf048153998a8066f9884c18d8ab36"
       }
     },
     "f07bf699d2b7": {
       "id": "f07bf699d2b7",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -10466,7 +10947,7 @@
         "repo": "stablyai/orca",
         "kind": "ci",
         "file": ".github/workflows/node-server-tests.yml",
-        "line": 1081,
+        "line": 1088,
         "ref": "config/scripts/merge-orcad-prebuilds.mjs",
         "path": "config/scripts/merge-orcad-prebuilds.mjs",
         "context": "job desktop_template",
@@ -10478,7 +10959,7 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/orcad-distribution/prebuilds/merge-orcad-prebuilds.mjs",
         "confidence": 0.8,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "f14ae5beb432": {
@@ -10516,7 +10997,7 @@
       "id": "f18fd06bfdc4",
       "state": "new",
       "first_seen": "2026-12-02T09:32:02Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-12-02T09:32:02Z",
@@ -10541,14 +11022,14 @@
         "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
         "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
         "confidence": 0.99,
-        "head_sha": "32ead61faae1507ff8954c92be0765fbce856ae3"
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "f20b6b7dfaf2": {
       "id": "f20b6b7dfaf2",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10579,7 +11060,7 @@
       "id": "f2ed2bbe74e5",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10603,14 +11084,14 @@
         "deleted_in": null,
         "live_alternative": "extensions/copilot/assets/prompts/skills/agent-customization/references/hooks.md",
         "confidence": 0.55,
-        "head_sha": "f5b2b95fc58245ca7c5f0b3f99eca15ae33e18fe"
+        "head_sha": "4b2e229d9eecadaab4b4c2825906a0c2a4ae8f68"
       }
     },
     "f56a2482c69f": {
       "id": "f56a2482c69f",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10671,7 +11152,7 @@
       "id": "f6ab5fc23d23",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10696,14 +11177,44 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-production-audit.mjs",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
+      }
+    },
+    "f78fada83051": {
+      "id": "f78fada83051",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-web-links/package.json",
+        "line": 7,
+        "ref": "lib/addon-web-links.mjs",
+        "path": "src/packages/xterm/addons/addon-web-links/lib/addon-web-links.mjs",
+        "context": "package.json module",
+        "evidence": [
+          "src/packages/xterm/addons/addon-web-links/package.json \"module\" points to lib/addon-web-links.mjs"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "f7ca5871f754": {
       "id": "f7ca5871f754",
       "state": "new",
       "first_seen": "2026-11-22T09:23:55Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-22T09:23:55Z",
@@ -10728,14 +11239,14 @@
         "deleted_in": null,
         "live_alternative": "packages/cli-rs/parity/machines/plugins.test.tsx",
         "confidence": 0.75,
-        "head_sha": "aaf447529c438123d222fd7668352860117e4a08"
+        "head_sha": "d61c1913939383a86744bcd491cfd2e1984373c6"
       }
     },
     "f83c93d96d01": {
       "id": "f83c93d96d01",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10759,14 +11270,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "fc95b2bdd686c9667ebf1261e890185c6d9bdf7f"
+        "head_sha": "404d82bc2f0ec05b9e0a6568a01daaf6afca9ef2"
       }
     },
     "f8f3ad188ce1": {
       "id": "f8f3ad188ce1",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10829,7 +11340,7 @@
       "id": "faf17fbbd267",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10853,7 +11364,7 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci-collect-checks.sh",
         "confidence": 0.8,
-        "head_sha": "853aaea7887e89e58adcf92183d71b244859f094"
+        "head_sha": "58f17db7752353bb6b4d8c315b401745450e66cd"
       }
     },
     "fafc4a604ef1": {
@@ -10891,7 +11402,7 @@
       "id": "fb4ce15fcfb6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10903,7 +11414,7 @@
         "repo": "morluto/rea",
         "kind": "ci",
         "file": ".github/workflows/cache-retention.yml",
-        "line": 138,
+        "line": 134,
         "ref": "trusted-retention/scripts/ci/cache-retention.mjs",
         "path": "trusted-retention/scripts/ci/cache-retention.mjs",
         "context": "job retain",
@@ -10916,14 +11427,14 @@
         "deleted_in": null,
         "live_alternative": "scripts/ci/cache-retention.mjs",
         "confidence": 0.8,
-        "head_sha": "3caaac8f3e0cbf86002dde5bc692bd125292910c"
+        "head_sha": "7103acc6738ece91b231ba781686c011081dd917"
       }
     },
     "fb7994daca03": {
       "id": "fb7994daca03",
       "state": "new",
       "first_seen": "2026-11-26T09:28:05Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-11-26T09:28:05Z",
@@ -10953,7 +11464,7 @@
       "id": "fc73999400b9",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -10965,26 +11476,26 @@
         "repo": "NousResearch/hermes-agent",
         "kind": "doc",
         "file": "apps/desktop/BUILDING.md",
-        "line": 489,
+        "line": 492,
         "ref": "../../docs/pm-audit-status.md",
         "path": "docs/pm-audit-status.md",
         "context": "separate in [PM audit status](../../docs/pm-audit-status.md).",
         "evidence": [
-          "apps/desktop/BUILDING.md:489 links to ../../docs/pm-audit-status.md",
+          "apps/desktop/BUILDING.md:492 links to ../../docs/pm-audit-status.md",
           "same file name exists at apps/docs/content/en/developer-guide/pm-audit-status.md"
         ],
         "recovery_sha": null,
         "deleted_in": null,
         "live_alternative": "apps/docs/content/en/developer-guide/pm-audit-status.md",
         "confidence": 0.55,
-        "head_sha": "643094c0d33a5ddddbee55c0d4fb7b70d24d8c2e"
+        "head_sha": "584faaea58acf567bf1df268a33c3773f515804f"
       }
     },
     "fc79b7768c86": {
       "id": "fc79b7768c86",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -11008,14 +11519,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "fcd5ff24b6f6": {
       "id": "fcd5ff24b6f6",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -11038,14 +11549,14 @@
         "deleted_in": null,
         "live_alternative": null,
         "confidence": 0.6,
-        "head_sha": "e018ed8b99eca2bef24dcd5299146e4e9ab002c4"
+        "head_sha": "22f5e5ba5fe4990824a6d5101e75d752763d9ac0"
       }
     },
     "fcf2f7ebf83c": {
       "id": "fcf2f7ebf83c",
       "state": "new",
       "first_seen": "2026-10-24T14:57:35Z",
-      "last_seen": "2026-12-25T09:24:22Z",
+      "last_seen": "2026-12-26T09:24:31Z",
       "history": [
         {
           "at": "2026-10-24T14:57:35Z",
@@ -11070,7 +11581,7 @@
         "deleted_in": null,
         "live_alternative": "main.py",
         "confidence": 0.8,
-        "head_sha": "9d14e3326bcb3e7ada2afbd12ec6d19cd92c9935"
+        "head_sha": "42fcf290e59d10fc02f0ffeda9a2be8232402b88"
       }
     },
     "fe60adc0a327": {
@@ -11101,6 +11612,36 @@
         "live_alternative": null,
         "confidence": 0.6,
         "head_sha": "da0d9842537f4ce472691d53ad9467eaa5a0b0a8"
+      }
+    },
+    "ff44a3390a2c": {
+      "id": "ff44a3390a2c",
+      "state": "new",
+      "first_seen": "2026-12-26T09:24:31Z",
+      "last_seen": "2026-12-26T09:24:31Z",
+      "history": [
+        {
+          "at": "2026-12-26T09:24:31Z",
+          "state": "new",
+          "by": "scanner"
+        }
+      ],
+      "finding": {
+        "repo": "stablyai/orca",
+        "kind": "import",
+        "file": "src/packages/xterm/addons/addon-fit/package.json",
+        "line": 7,
+        "ref": "lib/addon-fit.mjs",
+        "path": "src/packages/xterm/addons/addon-fit/lib/addon-fit.mjs",
+        "context": "package.json module",
+        "evidence": [
+          "src/packages/xterm/addons/addon-fit/package.json \"module\" points to lib/addon-fit.mjs"
+        ],
+        "recovery_sha": null,
+        "deleted_in": null,
+        "live_alternative": null,
+        "confidence": 0.6,
+        "head_sha": "e96eba18db2a5cc2cfed422c8613cbcdd45195d9"
       }
     },
     "ffdd2ddc504b": {
