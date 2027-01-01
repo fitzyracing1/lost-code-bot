@@ -1,5 +1,5 @@
 {
-  "scanned_at": "2026-12-31T09:24:12Z",
+  "scanned_at": "2027-01-01T09:24:14Z",
   "repos": {
     "codecrafters-io/build-your-own-x": 0,
     "morluto/rea": 11,
@@ -14,8 +14,8 @@
     "react/react": 9,
     "anomalyco/opencode": 8,
     "stablyai/orca": 40,
-    "TheAlgorithms/Python": 0,
     "firecrawl/firecrawl": 7,
+    "TheAlgorithms/Python": 0,
     "DietrichGebert/ponytail": 0,
     "yt-dlp/yt-dlp": 0,
     "n8n-io/n8n": 25,
@@ -41,8 +41,8 @@
     "huggingface/transformers": 40,
     "clash-verge-rev/clash-verge-rev": 0,
     "Graphify-Labs/graphify": 0,
-    "AUTOMATIC1111/stable-diffusion-webui": 0,
     "farion1231/cc-switch": 0,
+    "AUTOMATIC1111/stable-diffusion-webui": 0,
     "langgenius/dify": 4,
     "open-webui/open-webui": 0,
     "anthropics/claude-code": 0,
@@ -56,7 +56,7 @@
   },
   "api_calls": 194,
   "rate_remaining": 4804,
-  "seconds": 310,
+  "seconds": 285,
   "findings": [
     {
       "repo": "morluto/rea",
@@ -238,13 +238,13 @@
       "deleted_in": null,
       "live_alternative": "apps/android/scripts/diagnose-session-snooze.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1184,
+      "line": 1185,
       "ref": ".ci-harness/scripts/ci-resolve-runner-profile.sh",
       "path": ".ci-harness/scripts/ci-resolve-runner-profile.sh",
       "context": "job preflight",
@@ -257,13 +257,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-resolve-runner-profile.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1379,
+      "line": 1380,
       "ref": "./.ci-harness/scripts/lib/release-context.mjs",
       "path": ".ci-harness/scripts/lib/release-context.mjs",
       "context": "job preflight",
@@ -276,13 +276,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/release-context.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1581,
+      "line": 1582,
       "ref": ".ci-harness/scripts/ci-build-manifest.mjs",
       "path": ".ci-harness/scripts/ci-build-manifest.mjs",
       "context": "job preflight",
@@ -295,13 +295,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-build-manifest.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1588,
+      "line": 1589,
       "ref": ".ci-harness/scripts/ci-adaptive-priors.mjs",
       "path": ".ci-harness/scripts/ci-adaptive-priors.mjs",
       "context": "job preflight",
@@ -314,13 +314,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-adaptive-priors.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1710,
+      "line": 1711,
       "ref": ".ci-harness/scripts/detect-private-keys.mts",
       "path": ".ci-harness/scripts/detect-private-keys.mts",
       "context": "job security-fast",
@@ -333,13 +333,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/detect-private-keys.mts",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1760,
+      "line": 1761,
       "ref": ".ci-harness/.github/actions/install-security-scanners.sh",
       "path": ".ci-harness/.github/actions/install-security-scanners.sh",
       "context": "job security-fast",
@@ -352,13 +352,13 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/install-security-scanners.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1782,
+      "line": 1783,
       "ref": ".ci-harness/.github/actions/setup-pnpm-store-cache/ensure-node.sh",
       "path": ".ci-harness/.github/actions/setup-pnpm-store-cache/ensure-node.sh",
       "context": "job security-fast",
@@ -371,13 +371,13 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 1814,
+      "line": 1815,
       "ref": ".ci-harness/scripts/ci-production-audit.mjs",
       "path": ".ci-harness/scripts/ci-production-audit.mjs",
       "context": "job security-fast",
@@ -390,13 +390,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-production-audit.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 2049,
+      "line": 2050,
       "ref": ".ci-harness/scripts/macos-native-runtime-artifact.mjs",
       "path": ".ci-harness/scripts/macos-native-runtime-artifact.mjs",
       "context": "job build-artifacts",
@@ -409,13 +409,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/macos-native-runtime-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 2131,
+      "line": 2132,
       "ref": ".ci-harness/scripts/ci-collect-checks.sh",
       "path": ".ci-harness/scripts/ci-collect-checks.sh",
       "context": "job build-artifacts",
@@ -428,13 +428,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-collect-checks.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 2334,
+      "line": 2335,
       "ref": "scripts/ensure-cli-startup-build.mjs",
       "path": "scripts/ensure-cli-startup-build.mjs",
       "context": "job build-artifacts",
@@ -446,13 +446,13 @@
       "deleted_in": "c70aee247e831d21895f5ea3dda7497c50af0721",
       "live_alternative": null,
       "confidence": 0.9,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 3093,
+      "line": 3094,
       "ref": ".ci-harness/scripts/ci-install-ui-media.sh",
       "path": ".ci-harness/scripts/ci-install-ui-media.sh",
       "context": "job checks-ui-e2e-real-gateway",
@@ -465,13 +465,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-install-ui-media.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 3396,
+      "line": 3397,
       "ref": ".ci-harness/.github/actions/git-owner/owner.py",
       "path": ".ci-harness/.github/actions/git-owner/owner.py",
       "context": "job checks-fast-core",
@@ -484,13 +484,13 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/git-owner/owner.py",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 4354,
+      "line": 4364,
       "ref": "./.ci-harness/scripts/lib/process-memory.mts",
       "path": ".ci-harness/scripts/lib/process-memory.mts",
       "context": "job checks-node-core-test-nondist-shard",
@@ -503,13 +503,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/process-memory.mts",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 4464,
+      "line": 4474,
       "ref": ".ci-harness/scripts/ci-npm-lock-admission.mjs",
       "path": ".ci-harness/scripts/ci-npm-lock-admission.mjs",
       "context": "job check-shard",
@@ -521,13 +521,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-npm-lock-admission.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 4576,
+      "line": 4586,
       "ref": ".ci-harness/scripts/ci-check-shard.sh",
       "path": ".ci-harness/scripts/ci-check-shard.sh",
       "context": "job check-shard",
@@ -539,13 +539,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-check-shard.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 4638,
+      "line": 4648,
       "ref": ".ci-harness/scripts/ci-static-step.sh",
       "path": ".ci-harness/scripts/ci-static-step.sh",
       "context": "job check-lint-hosted-core-shard",
@@ -557,13 +557,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-static-step.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 4896,
+      "line": 4906,
       "ref": ".ci-harness/scripts/ci-additional-checks.sh",
       "path": ".ci-harness/scripts/ci-additional-checks.sh",
       "context": "job check-additional-shard",
@@ -575,13 +575,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-additional-checks.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 5363,
+      "line": 5373,
       "ref": ".ci-harness/scripts/lib/swift-toolchain.sh",
       "path": ".ci-harness/scripts/lib/swift-toolchain.sh",
       "context": "job macos-swift",
@@ -593,13 +593,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/swift-toolchain.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 5505,
+      "line": 5515,
       "ref": ".ci-harness/scripts/swift-build-cache-metadata.mjs",
       "path": ".ci-harness/scripts/swift-build-cache-metadata.mjs",
       "context": "job macos-swift",
@@ -611,13 +611,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/swift-build-cache-metadata.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 6108,
+      "line": 6118,
       "ref": "./.ci-harness/scripts/lib/ci-ios-smoke-plan.mjs",
       "path": ".ci-harness/scripts/lib/ci-ios-smoke-plan.mjs",
       "context": "job ios-build",
@@ -629,13 +629,13 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/ci-ios-smoke-plan.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
       "kind": "ci",
       "file": ".github/workflows/ci.yml",
-      "line": 6157,
+      "line": 6167,
       "ref": ".ci-harness/scripts/ci-xcodebuild.mjs",
       "path": ".ci-harness/scripts/ci-xcodebuild.mjs",
       "context": "job ios-build",
@@ -647,7 +647,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-xcodebuild.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -665,7 +665,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ios-screenshot-evidence.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -683,7 +683,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci-collect-checks.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -701,7 +701,7 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/setup-android-toolchain/install-packages.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -719,7 +719,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/release-upgrade-baseline.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -737,7 +737,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/lib/upgrade-survivor-policy.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -755,7 +755,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -773,7 +773,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/relay-build-limit-warnings.mts",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -791,7 +791,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -809,7 +809,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -827,7 +827,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/verify-authorized-beta-focused-candidate.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -845,7 +845,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/validate-authorized-beta-focused-evidence.mts",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -863,7 +863,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/release-ci-summary.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -881,7 +881,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/docker-release-artifacts.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -899,7 +899,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/check-docs-mdx.mts",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -917,7 +917,7 @@
       "deleted_in": null,
       "live_alternative": ".github/actions/setup-pnpm-store-cache/ensure-node.sh",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -935,7 +935,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/full-release-publication-contract.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "openclaw/openclaw",
@@ -953,7 +953,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/release-tooling-identity.mjs",
       "confidence": 0.8,
-      "head_sha": "25530aa6967d9b09f5f317b91bbec9d8d64ebb5e"
+      "head_sha": "962edffc9ff739a11971fbc7456027fb2b0384dd"
     },
     {
       "repo": "affaan-m/ECC",
@@ -972,7 +972,7 @@
       "deleted_in": null,
       "live_alternative": "tests/ci/packed-artifact-lifecycle.js",
       "confidence": 0.8,
-      "head_sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
+      "head_sha": "3b1d096f631c2f14f219ee6c8b3d23f5dfd31d48"
     },
     {
       "repo": "affaan-m/ECC",
@@ -991,7 +991,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci/verify-release-gates.js",
       "confidence": 0.8,
-      "head_sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
+      "head_sha": "3b1d096f631c2f14f219ee6c8b3d23f5dfd31d48"
     },
     {
       "repo": "affaan-m/ECC",
@@ -1010,7 +1010,7 @@
       "deleted_in": null,
       "live_alternative": "tests/ci/packed-artifact-lifecycle.js",
       "confidence": 0.8,
-      "head_sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
+      "head_sha": "3b1d096f631c2f14f219ee6c8b3d23f5dfd31d48"
     },
     {
       "repo": "affaan-m/ECC",
@@ -1029,7 +1029,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci/verify-release-gates.js",
       "confidence": 0.8,
-      "head_sha": "e9d7b7fea1f123b175ae11730b3ddb9af27930d9"
+      "head_sha": "3b1d096f631c2f14f219ee6c8b3d23f5dfd31d48"
     },
     {
       "repo": "deepseek-ai/deepseek-harness",
@@ -1746,7 +1746,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1764,7 +1764,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1783,7 +1783,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/ci/check_macos_notary_auth.py",
       "confidence": 0.8,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1802,7 +1802,7 @@
       "deleted_in": null,
       "live_alternative": "scripts/releases/pick_tags.py",
       "confidence": 0.8,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1820,7 +1820,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
       "confidence": 0.55,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1838,7 +1838,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/shared-bundle-builds.md",
       "confidence": 0.55,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1856,7 +1856,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/macos-bundle-updates.md",
       "confidence": 0.55,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1874,7 +1874,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/stable-releases.md",
       "confidence": 0.55,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1892,7 +1892,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/developer-guide/pm-audit-status.md",
       "confidence": 0.55,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "NousResearch/hermes-agent",
@@ -1910,7 +1910,7 @@
       "deleted_in": null,
       "live_alternative": "apps/docs/content/en/reference/package-management.md",
       "confidence": 0.55,
-      "head_sha": "8b2539d566681e3f2271d090a7e388eb6b2c3b91"
+      "head_sha": "0d0a50342cb759cc3a25bb28be21496f4e1e36ed"
     },
     {
       "repo": "torvalds/linux",
@@ -1929,7 +1929,7 @@
       "deleted_in": "22ef8a263c17f02176e3a322b76da07411092c17",
       "live_alternative": "tools/net/ynl/tests/ethtool.py",
       "confidence": 0.9,
-      "head_sha": "f69035c81d74357401522b7e4275fa6d7f482a85"
+      "head_sha": "4282ca8931bb8199f569bb2bb46752b22b6b31f4"
     },
     {
       "repo": "react/react",
@@ -2076,7 +2076,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2094,7 +2094,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2112,7 +2112,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2130,7 +2130,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2148,7 +2148,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2166,7 +2166,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2185,7 +2185,7 @@
       "deleted_in": null,
       "live_alternative": "packages/cli-rs/parity/machines/plugins.test.tsx",
       "confidence": 0.75,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "anomalyco/opencode",
@@ -2204,7 +2204,7 @@
       "deleted_in": null,
       "live_alternative": "packages/plugins/figma/skills/figma-generate-library/references/token-creation.md",
       "confidence": 0.55,
-      "head_sha": "7daf7e7199f6a716636d9d0b8df023229cc12de8"
+      "head_sha": "581e12159cfe9bf616429b6cf65f8aee4135d4e6"
     },
     {
       "repo": "stablyai/orca",
@@ -2223,7 +2223,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2242,7 +2242,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/versioning/adhoc-build-version.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2261,7 +2261,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2280,7 +2280,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2299,7 +2299,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2318,7 +2318,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/publication/github-refusals.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2337,7 +2337,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2356,7 +2356,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2375,7 +2375,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/publication/github-refusals.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2394,7 +2394,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2413,7 +2413,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/publication/github-refusals.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2432,7 +2432,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/versioning/hourly-build-version.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2451,7 +2451,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2470,7 +2470,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/native-build/windows/build-windows-process-tree-addon.mjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2489,7 +2489,7 @@
       "deleted_in": "9bd6272fdf4e1f2bbef43ac8c56722cf2ba31641",
       "live_alternative": "config/scripts/native-build/windows/windows-process-tree-creation-time.cjs",
       "confidence": 0.99,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2507,7 +2507,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/native-build/windows/build-windows-security-addon.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2525,7 +2525,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/template/build-orcad-template.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2543,7 +2543,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/prebuilds/build-orcad-prebuilds.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2561,7 +2561,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/prebuilds/merge-orcad-prebuilds.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2579,7 +2579,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/template/verify-packaged-orcad-template.cjs",
       "confidence": 0.7,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2597,7 +2597,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/electron-installation/platform-layout/install-electron-package-binary.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2615,7 +2615,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2633,7 +2633,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/orcad-distribution/template/packaged-orcad-template.cjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2651,7 +2651,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2669,13 +2669,13 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/release/javascript-artifacts/release-javascript-artifact.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/release-mac-build.yml",
-      "line": 480,
+      "line": 483,
       "ref": ".workflow-tools/config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
       "path": ".workflow-tools/config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
       "context": "job build-mac-arch",
@@ -2687,13 +2687,13 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/gate-mac-update-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
       "kind": "ci",
       "file": ".github/workflows/release-mac-build.yml",
-      "line": 482,
+      "line": 485,
       "ref": ".workflow-tools/config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "path": ".workflow-tools/config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "context": "job build-mac-arch",
@@ -2705,7 +2705,7 @@
       "deleted_in": null,
       "live_alternative": "config/scripts/desktop-distribution/macos/adhoc-mac-manifests.mjs",
       "confidence": 0.8,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2722,7 +2722,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2739,7 +2739,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2756,7 +2756,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2773,7 +2773,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2790,7 +2790,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2807,7 +2807,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2824,7 +2824,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2841,7 +2841,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2858,7 +2858,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2875,7 +2875,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2892,7 +2892,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2909,7 +2909,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "stablyai/orca",
@@ -2926,7 +2926,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "5cf7f2b027835181070aff54f75a1e018cd97622"
+      "head_sha": "713f2b47a01e8fb98f689852455d55765f00d07a"
     },
     {
       "repo": "firecrawl/firecrawl",
@@ -2944,7 +2944,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "edb17a35742e53e1b5879b69be46c6a2c50a3f1c"
+      "head_sha": "ec940138f15c4e46c958b498e635e1c55eb7bf74"
     },
     {
       "repo": "n8n-io/n8n",
@@ -2962,7 +2962,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "89cdf68e2c558f25a6bf834332c45513b0810fe8"
+      "head_sha": "0003f074c22c93e623b9bd878a79fb66fc39e0e3"
     },
     {
       "repo": "n8n-io/n8n",
@@ -2980,7 +2980,7 @@
       "deleted_in": null,
       "live_alternative": ".github/pull_request_template.md",
       "confidence": 0.55,
-      "head_sha": "89cdf68e2c558f25a6bf834332c45513b0810fe8"
+      "head_sha": "0003f074c22c93e623b9bd878a79fb66fc39e0e3"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -2998,7 +2998,7 @@
       "deleted_in": "43a0f254074dc5f18c00817ca969514de4202533",
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "98e5d7a5c83755b657c91c81dc54540beb6a9e12"
+      "head_sha": "67cb9c2bfb5d216158e4711f2e5a6744487c3ef9"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -3017,7 +3017,7 @@
       "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
       "live_alternative": "tensorflow/lite/g3doc/android/delegates/nnapi.md",
       "confidence": 0.75,
-      "head_sha": "98e5d7a5c83755b657c91c81dc54540beb6a9e12"
+      "head_sha": "67cb9c2bfb5d216158e4711f2e5a6744487c3ef9"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -3035,7 +3035,7 @@
       "deleted_in": "ee6edaaeb02c645ed1f67fcc9140588a8cb834c0",
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "98e5d7a5c83755b657c91c81dc54540beb6a9e12"
+      "head_sha": "67cb9c2bfb5d216158e4711f2e5a6744487c3ef9"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -3053,7 +3053,7 @@
       "deleted_in": "50b0cf2bd8e0dee902d9ca4e0cb45c9e0e743bd8",
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "98e5d7a5c83755b657c91c81dc54540beb6a9e12"
+      "head_sha": "67cb9c2bfb5d216158e4711f2e5a6744487c3ef9"
     },
     {
       "repo": "tensorflow/tensorflow",
@@ -3071,7 +3071,7 @@
       "deleted_in": "6c2bf6576321ad53ff1eb6d66b6efae2c93ef4e0",
       "live_alternative": null,
       "confidence": 0.55,
-      "head_sha": "98e5d7a5c83755b657c91c81dc54540beb6a9e12"
+      "head_sha": "67cb9c2bfb5d216158e4711f2e5a6744487c3ef9"
     },
     {
       "repo": "trekhleb/javascript-algorithms",
@@ -3126,7 +3126,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3144,7 +3144,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3162,7 +3162,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3180,7 +3180,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3198,7 +3198,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3216,7 +3216,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.65,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3234,7 +3234,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3252,7 +3252,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.6,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3270,7 +3270,7 @@
       "deleted_in": null,
       "live_alternative": "LICENSE.txt",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3288,7 +3288,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/assets/prompts/skills/agent-customization/references/hooks.md",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3306,7 +3306,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/test/pipeline/test/fixtures/config.json",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3324,7 +3324,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/expectedEditCaptureController.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3342,7 +3342,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/node/debugRecorder.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3360,7 +3360,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/inlineEditDebugComponent.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3378,7 +3378,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/vscode-node/components/nesFeedbackSubmitter.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3396,7 +3396,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/src/extension/inlineEdits/common/observableWorkspaceRecordingReplayer.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3414,7 +3414,7 @@
       "deleted_in": null,
       "live_alternative": "extensions/copilot/test/simulation/inlineEdit/inlineEditTester.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3432,7 +3432,7 @@
       "deleted_in": null,
       "live_alternative": "src/vs/platform/agentHost/node/claude/claudeAgent.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3450,7 +3450,7 @@
       "deleted_in": null,
       "live_alternative": "src/vs/platform/agentHost/common/pendingRequestRegistry.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "microsoft/vscode",
@@ -3468,7 +3468,7 @@
       "deleted_in": null,
       "live_alternative": "src/vs/platform/agentHost/node/copilot/copilotAgent.ts",
       "confidence": 0.55,
-      "head_sha": "2b340e82846db589c2575b1aee8aa9edb49c1479"
+      "head_sha": "19202fa5a840df09446f3f1804fb5ecf3e6a9d9e"
     },
     {
       "repo": "flutter/flutter",
@@ -3486,7 +3486,7 @@
       "deleted_in": null,
       "live_alternative": "dev/bots/suite_runners/run_android_hardware_smoke_tests.dart",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3504,7 +3504,7 @@
       "deleted_in": null,
       "live_alternative": "docs/contributing/Chat.md",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3522,7 +3522,7 @@
       "deleted_in": null,
       "live_alternative": "docs/contributing/Setting-up-the-Framework-development-environment.md",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3540,7 +3540,7 @@
       "deleted_in": null,
       "live_alternative": "engine/src/flutter/impeller/renderer/renderer_unittests.cc",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3558,7 +3558,7 @@
       "deleted_in": null,
       "live_alternative": "docs/engine/contributing/Setting-up-the-Engine-development-environment.md",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3576,7 +3576,7 @@
       "deleted_in": null,
       "live_alternative": "docs/platforms/android/Android-Platform-Views.md",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3594,7 +3594,7 @@
       "deleted_in": null,
       "live_alternative": "docs/engine/testing/Testing-the-engine.md",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3612,7 +3612,7 @@
       "deleted_in": null,
       "live_alternative": "engine/src/flutter/ci/builders/standalone/mac_ios_debug_unopt_sim_arm64.json",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "flutter/flutter",
@@ -3630,7 +3630,7 @@
       "deleted_in": null,
       "live_alternative": "packages/flutter_tools/test/general.shard/android/gradle_utils_test.dart",
       "confidence": 0.55,
-      "head_sha": "e5eacc246848e492a954bec951948ebe8d3c4619"
+      "head_sha": "76aae2c85f0db7946145c2f87d53d25303c6ba48"
     },
     {
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -3853,7 +3853,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3871,7 +3871,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3889,7 +3889,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3908,7 +3908,7 @@
       "deleted_in": null,
       "live_alternative": "src/transformers/cli/chat.py",
       "confidence": 0.8,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3926,7 +3926,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3944,7 +3944,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3962,7 +3962,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3980,7 +3980,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -3998,7 +3998,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4016,7 +4016,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4034,7 +4034,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4052,7 +4052,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4070,7 +4070,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4088,7 +4088,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4106,7 +4106,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4123,7 +4123,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4140,7 +4140,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4157,7 +4157,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4174,7 +4174,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4191,7 +4191,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4208,7 +4208,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4225,7 +4225,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4242,7 +4242,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4259,7 +4259,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4276,7 +4276,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4293,7 +4293,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4310,7 +4310,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4327,7 +4327,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4344,7 +4344,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4361,7 +4361,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4378,7 +4378,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4395,7 +4395,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4412,7 +4412,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4429,7 +4429,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4446,7 +4446,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4463,7 +4463,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4480,7 +4480,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4497,7 +4497,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4514,7 +4514,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "huggingface/transformers",
@@ -4531,7 +4531,7 @@
       "deleted_in": null,
       "live_alternative": null,
       "confidence": 0.7,
-      "head_sha": "ecff27cf19b4fbbd7a75167eb40c8a35e12bfff6"
+      "head_sha": "bca8e2bce57fcb10b418a54c37b8585d35449c16"
     },
     {
       "repo": "langgenius/dify",
@@ -4755,7 +4755,7 @@
       "deleted_in": null,
       "live_alternative": "main.py",
       "confidence": 0.8,
-      "head_sha": "986ebad894a52a442c6ead08f3522d582cb48f3b"
+      "head_sha": "507b58302b1a4c466d64be50aca5173c88c30da6"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4774,7 +4774,7 @@
       "deleted_in": null,
       "live_alternative": ".ci/update_windows/update.py",
       "confidence": 0.8,
-      "head_sha": "986ebad894a52a442c6ead08f3522d582cb48f3b"
+      "head_sha": "507b58302b1a4c466d64be50aca5173c88c30da6"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4793,7 +4793,7 @@
       "deleted_in": null,
       "live_alternative": "main.py",
       "confidence": 0.8,
-      "head_sha": "986ebad894a52a442c6ead08f3522d582cb48f3b"
+      "head_sha": "507b58302b1a4c466d64be50aca5173c88c30da6"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4812,7 +4812,7 @@
       "deleted_in": null,
       "live_alternative": "main.py",
       "confidence": 0.8,
-      "head_sha": "986ebad894a52a442c6ead08f3522d582cb48f3b"
+      "head_sha": "507b58302b1a4c466d64be50aca5173c88c30da6"
     },
     {
       "repo": "Comfy-Org/ComfyUI",
@@ -4831,7 +4831,7 @@
       "deleted_in": null,
       "live_alternative": ".ci/update_windows/update.py",
       "confidence": 0.8,
-      "head_sha": "986ebad894a52a442c6ead08f3522d582cb48f3b"
+      "head_sha": "507b58302b1a4c466d64be50aca5173c88c30da6"
     }
   ]
 }
